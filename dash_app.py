@@ -111,19 +111,23 @@ weekly_compute = load_json_data("weekly-compute-hours")
 navbar = dbc.Navbar(
     dbc.Container([
         dbc.NavbarBrand([
-            html.I(className="fas fa-globe me-2"),
+            html.I(className="fas fa-globe me-2", style={"color": "#667eea"}),
             "Aethir Dashboard"
-        ], className="fw-bold", style={"fontSize": "1.3rem"}),
+        ], className="fw-bold", style={"fontSize": "1.3rem", "color": "#333"}),
         dbc.Nav([
-            dbc.NavItem(dbc.NavLink("Overview", href="/", active="exact")),
-            dbc.NavItem(dbc.NavLink("Staking", href="/staking", active="exact")),
-            dbc.NavItem(dbc.NavLink("GPU Network", href="/gpu", active="exact")),
-            dbc.NavItem(dbc.NavLink("Historical", href="/historical", active="exact")),
-        ], navbar=True),
+            dbc.NavItem(dbc.NavLink("Overview", href="/", active="exact", 
+                style={"color": "#667eea", "fontWeight": "500", "padding": "0.5rem 1rem"})),
+            dbc.NavItem(dbc.NavLink("Staking", href="/staking", active="exact",
+                style={"color": "#667eea", "fontWeight": "500", "padding": "0.5rem 1rem"})),
+            dbc.NavItem(dbc.NavLink("GPU Network", href="/gpu", active="exact",
+                style={"color": "#667eea", "fontWeight": "500", "padding": "0.5rem 1rem"})),
+            dbc.NavItem(dbc.NavLink("Historical", href="/historical", active="exact",
+                style={"color": "#667eea", "fontWeight": "500", "padding": "0.5rem 1rem"})),
+        ], navbar=True, className="ms-auto"),
     ], fluid=True),
     color="white",
     className="shadow-sm mb-4",
-    style={"borderBottom": "2px solid #667eea"}
+    style={"borderBottom": "3px solid #667eea", "padding": "0.75rem 0"}
 )
 
 
