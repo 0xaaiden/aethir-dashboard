@@ -860,7 +860,7 @@ def show_historical(mining_rewards, historical_revenue, compute_purchases, weekl
         with tabs[2]:
             if 'monthlyRevenue' in historical_revenue:
                 df_monthly = pd.DataFrame(historical_revenue['monthlyRevenue'])
-                df_monthly['Month'] = df_monthly.apply(lambda x: f"{x['year']}-{x['month']:02d}", axis=1)
+                df_monthly['Month'] = df_monthly.apply(lambda x: f"{int(x['year'])}-{int(x['month']):02d}", axis=1)
                 
                 fig = px.bar(
                     df_monthly,
