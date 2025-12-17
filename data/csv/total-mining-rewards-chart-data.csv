@@ -1,0 +1,8 @@
+endTime,monthFormat,startTime,value
+1748735999,2025 May,1746057600,"{'reward': '203685304.0737060000', 'rewardCommission': '10720279.1617740000', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1751327999,2025 Jun,1748736000,"{'reward': '103798303.6599515400', 'rewardCommission': '5463068.6136816600', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1754006399,2025 Jul,1751328000,"{'reward': '41680406.4084474000', 'rewardCommission': '2193705.6004446000', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1756684799,2025 Aug,1754006400,"{'reward': '41862727.3511465700', 'rewardCommission': '2203301.4395340300', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1759276799,2025 Sep,1756684800,"{'reward': '40534840.4807711100', 'rewardCommission': '2133412.6568826900', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1761955199,2025 Oct,1759276800,"{'reward': '41941645.4288820600', 'rewardCommission': '2207455.0225727400', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"
+1764547199,2025 Nov,1761955200,"{'reward': '40022025.8779918500', 'rewardCommission': '2106422.4146311500', 'serviceFee': '0', 'serviceFeeCommission': '0', 'vestingRewardTotal': None, 'unlockedRewardAllTotal': None, 'lockedRewardTotal': None}"

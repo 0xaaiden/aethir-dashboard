@@ -1,0 +1,834 @@
+{
+  "currentEmission": 548412275,
+  "timestamp": "15:46:24.022+00:00",
+  "emissionChartData": [
+    {
+      "date": "01-08-2024",
+      "totalEmission": 17180000
+    },
+    {
+      "date": "08-08-2024",
+      "totalEmission": 34360000
+    },
+    {
+      "date": "15-08-2024",
+      "totalEmission": 51540000
+    },
+    {
+      "date": "22-08-2024",
+      "totalEmission": 68720000
+    },
+    {
+      "date": "29-08-2024",
+      "totalEmission": 85900000
+    },
+    {
+      "date": "05-09-2024",
+      "totalEmission": 103080000
+    },
+    {
+      "date": "12-09-2024",
+      "totalEmission": 120260000
+    },
+    {
+      "date": "19-09-2024",
+      "totalEmission": 137440000
+    },
+    {
+      "date": "26-09-2024",
+      "totalEmission": 154620000
+    },
+    {
+      "date": "03-10-2024",
+      "totalEmission": 171800000
+    },
+    {
+      "date": "10-10-2024",
+      "totalEmission": 188980000
+    },
+    {
+      "date": "17-10-2024",
+      "totalEmission": 206160000
+    },
+    {
+      "date": "24-10-2024",
+      "totalEmission": 223340000
+    },
+    {
+      "date": "31-10-2024",
+      "totalEmission": 240520000
+    },
+    {
+      "date": "07-11-2024",
+      "totalEmission": 257700000
+    },
+    {
+      "date": "14-11-2024",
+      "totalEmission": 274880000
+    },
+    {
+      "date": "21-11-2024",
+      "totalEmission": 292060000
+    },
+    {
+      "date": "28-11-2024",
+      "totalEmission": 309240000
+    },
+    {
+      "date": "05-12-2024",
+      "totalEmission": 326420000
+    },
+    {
+      "date": "12-12-2024",
+      "totalEmission": 343600000
+    },
+    {
+      "date": "19-12-2024",
+      "totalEmission": 360780000
+    },
+    {
+      "date": "26-12-2024",
+      "totalEmission": 377960000
+    },
+    {
+      "date": "02-01-2025",
+      "totalEmission": 395140000
+    },
+    {
+      "date": "09-01-2025",
+      "totalEmission": 412320000
+    },
+    {
+      "date": "16-01-2025",
+      "totalEmission": 414412275
+    },
+    {
+      "date": "23-01-2025",
+      "totalEmission": 416412275
+    },
+    {
+      "date": "30-01-2025",
+      "totalEmission": 418412275
+    },
+    {
+      "date": "06-02-2025",
+      "totalEmission": 420412275
+    },
+    {
+      "date": "13-02-2025",
+      "totalEmission": 422412275
+    },
+    {
+      "date": "20-02-2025",
+      "totalEmission": 424412275
+    },
+    {
+      "date": "27-02-2025",
+      "totalEmission": 426412275
+    },
+    {
+      "date": "06-03-2025",
+      "totalEmission": 428412275
+    },
+    {
+      "date": "13-03-2025",
+      "totalEmission": 430412275
+    },
+    {
+      "date": "20-03-2025",
+      "totalEmission": 432412275
+    },
+    {
+      "date": "27-03-2025",
+      "totalEmission": 434412275
+    },
+    {
+      "date": "03-04-2025",
+      "totalEmission": 436412275
+    },
+    {
+      "date": "10-04-2025",
+      "totalEmission": 438412275
+    },
+    {
+      "date": "17-04-2025",
+      "totalEmission": 440412275
+    },
+    {
+      "date": "24-04-2025",
+      "totalEmission": 442412275
+    },
+    {
+      "date": "01-05-2025",
+      "totalEmission": 444412275
+    },
+    {
+      "date": "08-05-2025",
+      "totalEmission": 450412275
+    },
+    {
+      "date": "15-05-2025",
+      "totalEmission": 456412275
+    },
+    {
+      "date": "22-05-2025",
+      "totalEmission": 462412275
+    },
+    {
+      "date": "29-05-2025",
+      "totalEmission": 468412275
+    },
+    {
+      "date": "05-06-2025",
+      "totalEmission": 474412275
+    },
+    {
+      "date": "12-06-2025",
+      "totalEmission": 480412275
+    },
+    {
+      "date": "19-06-2025",
+      "totalEmission": 486412275
+    },
+    {
+      "date": "26-06-2025",
+      "totalEmission": 492412275
+    },
+    {
+      "date": "03-07-2025",
+      "totalEmission": 498412275
+    },
+    {
+      "date": "10-07-2025",
+      "totalEmission": 504412275
+    },
+    {
+      "date": "17-07-2025",
+      "totalEmission": 506412275
+    },
+    {
+      "date": "24-07-2025",
+      "totalEmission": 508412275
+    },
+    {
+      "date": "31-07-2025",
+      "totalEmission": 510412275
+    },
+    {
+      "date": "07-08-2025",
+      "totalEmission": 512412275
+    },
+    {
+      "date": "14-08-2025",
+      "totalEmission": 514412275
+    },
+    {
+      "date": "21-08-2025",
+      "totalEmission": 516412275
+    },
+    {
+      "date": "28-08-2025",
+      "totalEmission": 518412275
+    },
+    {
+      "date": "04-09-2025",
+      "totalEmission": 520412275
+    },
+    {
+      "date": "11-09-2025",
+      "totalEmission": 522412275
+    },
+    {
+      "date": "18-09-2025",
+      "totalEmission": 524412275
+    },
+    {
+      "date": "25-09-2025",
+      "totalEmission": 526412275
+    },
+    {
+      "date": "02-10-2025",
+      "totalEmission": 528412275
+    },
+    {
+      "date": "09-10-2025",
+      "totalEmission": 530412275
+    },
+    {
+      "date": "16-10-2025",
+      "totalEmission": 532412275
+    },
+    {
+      "date": "23-10-2025",
+      "totalEmission": 534412275
+    },
+    {
+      "date": "30-10-2025",
+      "totalEmission": 536412275
+    },
+    {
+      "date": "06-11-2025",
+      "totalEmission": 538412275
+    },
+    {
+      "date": "13-11-2025",
+      "totalEmission": 540412275
+    },
+    {
+      "date": "20-11-2025",
+      "totalEmission": 542412275
+    },
+    {
+      "date": "27-11-2025",
+      "totalEmission": 544412275
+    },
+    {
+      "date": "04-12-2025",
+      "totalEmission": 546412275
+    },
+    {
+      "date": "11-12-2025",
+      "totalEmission": 548412275
+    },
+    {
+      "date": "18-12-2025",
+      "totalEmission": 550412275
+    },
+    {
+      "date": "25-12-2025",
+      "totalEmission": 552412275
+    },
+    {
+      "date": "01-01-2026",
+      "totalEmission": 554412275
+    },
+    {
+      "date": "08-01-2026",
+      "totalEmission": 556412275
+    },
+    {
+      "date": "15-01-2026",
+      "totalEmission": 558412275
+    },
+    {
+      "date": "22-01-2026",
+      "totalEmission": 560412275
+    },
+    {
+      "date": "29-01-2026",
+      "totalEmission": 562412275
+    },
+    {
+      "date": "05-02-2026",
+      "totalEmission": 564412275
+    },
+    {
+      "date": "12-02-2026",
+      "totalEmission": 566412275
+    },
+    {
+      "date": "19-02-2026",
+      "totalEmission": 568412275
+    },
+    {
+      "date": "26-02-2026",
+      "totalEmission": 570412275
+    },
+    {
+      "date": "05-03-2026",
+      "totalEmission": 572412275
+    },
+    {
+      "date": "12-03-2026",
+      "totalEmission": 574412275
+    },
+    {
+      "date": "19-03-2026",
+      "totalEmission": 576412275
+    },
+    {
+      "date": "26-03-2026",
+      "totalEmission": 578412275
+    },
+    {
+      "date": "02-04-2026",
+      "totalEmission": 580412275
+    },
+    {
+      "date": "09-04-2026",
+      "totalEmission": 582412275
+    },
+    {
+      "date": "16-04-2026",
+      "totalEmission": 584412275
+    },
+    {
+      "date": "23-04-2026",
+      "totalEmission": 586412275
+    },
+    {
+      "date": "30-04-2026",
+      "totalEmission": 588412275
+    },
+    {
+      "date": "07-05-2026",
+      "totalEmission": 590412275
+    },
+    {
+      "date": "14-05-2026",
+      "totalEmission": 592412275
+    },
+    {
+      "date": "21-05-2026",
+      "totalEmission": 594412275
+    },
+    {
+      "date": "28-05-2026",
+      "totalEmission": 596412275
+    },
+    {
+      "date": "04-06-2026",
+      "totalEmission": 598412275
+    },
+    {
+      "date": "11-06-2026",
+      "totalEmission": 600412275
+    },
+    {
+      "date": "18-06-2026",
+      "totalEmission": 602412275
+    },
+    {
+      "date": "25-06-2026",
+      "totalEmission": 604412275
+    },
+    {
+      "date": "02-07-2026",
+      "totalEmission": 606412275
+    },
+    {
+      "date": "09-07-2026",
+      "totalEmission": 608412275
+    },
+    {
+      "date": "16-07-2026",
+      "totalEmission": 610412275
+    },
+    {
+      "date": "23-07-2026",
+      "totalEmission": 612412275
+    },
+    {
+      "date": "30-07-2026",
+      "totalEmission": 614412275
+    },
+    {
+      "date": "06-08-2026",
+      "totalEmission": 616412275
+    },
+    {
+      "date": "13-08-2026",
+      "totalEmission": 618412275
+    },
+    {
+      "date": "20-08-2026",
+      "totalEmission": 620412275
+    },
+    {
+      "date": "27-08-2026",
+      "totalEmission": 622412275
+    },
+    {
+      "date": "03-09-2026",
+      "totalEmission": 624412275
+    },
+    {
+      "date": "10-09-2026",
+      "totalEmission": 626412275
+    },
+    {
+      "date": "17-09-2026",
+      "totalEmission": 628412275
+    },
+    {
+      "date": "24-09-2026",
+      "totalEmission": 630412275
+    },
+    {
+      "date": "01-10-2026",
+      "totalEmission": 632412275
+    },
+    {
+      "date": "08-10-2026",
+      "totalEmission": 634412275
+    },
+    {
+      "date": "15-10-2026",
+      "totalEmission": 636412275
+    },
+    {
+      "date": "22-10-2026",
+      "totalEmission": 638412275
+    },
+    {
+      "date": "29-10-2026",
+      "totalEmission": 640412275
+    },
+    {
+      "date": "05-11-2026",
+      "totalEmission": 642412275
+    },
+    {
+      "date": "12-11-2026",
+      "totalEmission": 644412275
+    },
+    {
+      "date": "19-11-2026",
+      "totalEmission": 646412275
+    },
+    {
+      "date": "26-11-2026",
+      "totalEmission": 648412275
+    },
+    {
+      "date": "03-12-2026",
+      "totalEmission": 650412275
+    },
+    {
+      "date": "10-12-2026",
+      "totalEmission": 652412275
+    },
+    {
+      "date": "17-12-2026",
+      "totalEmission": 654412275
+    },
+    {
+      "date": "24-12-2026",
+      "totalEmission": 656412275
+    },
+    {
+      "date": "31-12-2026",
+      "totalEmission": 658412275
+    },
+    {
+      "date": "07-01-2027",
+      "totalEmission": 660412275
+    },
+    {
+      "date": "14-01-2027",
+      "totalEmission": 662412275
+    },
+    {
+      "date": "21-01-2027",
+      "totalEmission": 664412275
+    },
+    {
+      "date": "28-01-2027",
+      "totalEmission": 666412275
+    },
+    {
+      "date": "04-02-2027",
+      "totalEmission": 668412275
+    },
+    {
+      "date": "11-02-2027",
+      "totalEmission": 670412275
+    },
+    {
+      "date": "18-02-2027",
+      "totalEmission": 672412275
+    },
+    {
+      "date": "25-02-2027",
+      "totalEmission": 674412275
+    },
+    {
+      "date": "04-03-2027",
+      "totalEmission": 676412275
+    },
+    {
+      "date": "11-03-2027",
+      "totalEmission": 678412275
+    },
+    {
+      "date": "18-03-2027",
+      "totalEmission": 680412275
+    },
+    {
+      "date": "25-03-2027",
+      "totalEmission": 682412275
+    },
+    {
+      "date": "01-04-2027",
+      "totalEmission": 684412275
+    },
+    {
+      "date": "08-04-2027",
+      "totalEmission": 686412275
+    },
+    {
+      "date": "15-04-2027",
+      "totalEmission": 688412275
+    },
+    {
+      "date": "22-04-2027",
+      "totalEmission": 690412275
+    },
+    {
+      "date": "29-04-2027",
+      "totalEmission": 692412275
+    },
+    {
+      "date": "06-05-2027",
+      "totalEmission": 694412275
+    },
+    {
+      "date": "13-05-2027",
+      "totalEmission": 696412275
+    },
+    {
+      "date": "20-05-2027",
+      "totalEmission": 698412275
+    },
+    {
+      "date": "27-05-2027",
+      "totalEmission": 700412275
+    },
+    {
+      "date": "03-06-2027",
+      "totalEmission": 702412275
+    },
+    {
+      "date": "10-06-2027",
+      "totalEmission": 704412275
+    },
+    {
+      "date": "17-06-2027",
+      "totalEmission": 706412275
+    },
+    {
+      "date": "24-06-2027",
+      "totalEmission": 708412275
+    },
+    {
+      "date": "01-07-2027",
+      "totalEmission": 710412275
+    },
+    {
+      "date": "08-07-2027",
+      "totalEmission": 712412275
+    },
+    {
+      "date": "15-07-2027",
+      "totalEmission": 714412275
+    },
+    {
+      "date": "22-07-2027",
+      "totalEmission": 716412275
+    },
+    {
+      "date": "29-07-2027",
+      "totalEmission": 718412275
+    },
+    {
+      "date": "05-08-2027",
+      "totalEmission": 720412275
+    },
+    {
+      "date": "12-08-2027",
+      "totalEmission": 722412275
+    },
+    {
+      "date": "19-08-2027",
+      "totalEmission": 724412275
+    },
+    {
+      "date": "26-08-2027",
+      "totalEmission": 726412275
+    },
+    {
+      "date": "02-09-2027",
+      "totalEmission": 728412275
+    },
+    {
+      "date": "09-09-2027",
+      "totalEmission": 730412275
+    },
+    {
+      "date": "16-09-2027",
+      "totalEmission": 732412275
+    },
+    {
+      "date": "23-09-2027",
+      "totalEmission": 734412275
+    },
+    {
+      "date": "30-09-2027",
+      "totalEmission": 736412275
+    },
+    {
+      "date": "07-10-2027",
+      "totalEmission": 738412275
+    },
+    {
+      "date": "14-10-2027",
+      "totalEmission": 740412275
+    },
+    {
+      "date": "21-10-2027",
+      "totalEmission": 742412275
+    },
+    {
+      "date": "28-10-2027",
+      "totalEmission": 744412275
+    },
+    {
+      "date": "04-11-2027",
+      "totalEmission": 746412275
+    },
+    {
+      "date": "11-11-2027",
+      "totalEmission": 748412275
+    },
+    {
+      "date": "18-11-2027",
+      "totalEmission": 750412275
+    },
+    {
+      "date": "25-11-2027",
+      "totalEmission": 752412275
+    },
+    {
+      "date": "02-12-2027",
+      "totalEmission": 754412275
+    },
+    {
+      "date": "09-12-2027",
+      "totalEmission": 756412275
+    },
+    {
+      "date": "16-12-2027",
+      "totalEmission": 758412275
+    },
+    {
+      "date": "23-12-2027",
+      "totalEmission": 760412275
+    },
+    {
+      "date": "30-12-2027",
+      "totalEmission": 762412275
+    },
+    {
+      "date": "06-01-2028",
+      "totalEmission": 764412275
+    },
+    {
+      "date": "13-01-2028",
+      "totalEmission": 766412275
+    },
+    {
+      "date": "20-01-2028",
+      "totalEmission": 768412275
+    },
+    {
+      "date": "27-01-2028",
+      "totalEmission": 770412275
+    },
+    {
+      "date": "03-02-2028",
+      "totalEmission": 772412275
+    },
+    {
+      "date": "10-02-2028",
+      "totalEmission": 774412275
+    },
+    {
+      "date": "17-02-2028",
+      "totalEmission": 776412275
+    },
+    {
+      "date": "24-02-2028",
+      "totalEmission": 778412275
+    },
+    {
+      "date": "02-03-2028",
+      "totalEmission": 780412275
+    },
+    {
+      "date": "09-03-2028",
+      "totalEmission": 782412275
+    },
+    {
+      "date": "16-03-2028",
+      "totalEmission": 784412275
+    },
+    {
+      "date": "23-03-2028",
+      "totalEmission": 786412275
+    },
+    {
+      "date": "30-03-2028",
+      "totalEmission": 788412275
+    },
+    {
+      "date": "06-04-2028",
+      "totalEmission": 790412275
+    },
+    {
+      "date": "13-04-2028",
+      "totalEmission": 792412275
+    },
+    {
+      "date": "20-04-2028",
+      "totalEmission": 794412275
+    },
+    {
+      "date": "27-04-2028",
+      "totalEmission": 796412275
+    },
+    {
+      "date": "04-05-2028",
+      "totalEmission": 798412275
+    },
+    {
+      "date": "11-05-2028",
+      "totalEmission": 800412275
+    },
+    {
+      "date": "18-05-2028",
+      "totalEmission": 802412275
+    },
+    {
+      "date": "25-05-2028",
+      "totalEmission": 804412275
+    },
+    {
+      "date": "01-06-2028",
+      "totalEmission": 806412275
+    },
+    {
+      "date": "08-06-2028",
+      "totalEmission": 808412275
+    },
+    {
+      "date": "15-06-2028",
+      "totalEmission": 810412275
+    },
+    {
+      "date": "22-06-2028",
+      "totalEmission": 812412275
+    },
+    {
+      "date": "29-06-2028",
+      "totalEmission": 814412275
+    },
+    {
+      "date": "06-07-2028",
+      "totalEmission": 816412275
+    },
+    {
+      "date": "11-07-2028",
+      "totalEmission": 818412275
+    }
+  ]
+}

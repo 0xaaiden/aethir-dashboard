@@ -1,0 +1,824 @@
+[
+  {
+    "spec": "PC-L4",
+    "specName": "PC-Basic",
+    "stakeTotal": 34,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "PC-L3",
+    "specName": "PC-Standard",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "PC-L2",
+    "specName": "PC-Advanced",
+    "stakeTotal": 129,
+    "unstakeTotal": 195
+  },
+  {
+    "spec": "PC-L1",
+    "specName": "PC-Premium",
+    "stakeTotal": 13,
+    "unstakeTotal": 49
+  },
+  {
+    "spec": "Mobile-L4",
+    "specName": "Mobile-Basic",
+    "stakeTotal": 18,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "Mobile-L3",
+    "specName": "Mobile-Standard",
+    "stakeTotal": 26370,
+    "unstakeTotal": 12696
+  },
+  {
+    "spec": "Mobile-L2",
+    "specName": "Mobile-Advanced",
+    "stakeTotal": 18,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "Mobile-L1",
+    "specName": "Mobile-Premium",
+    "stakeTotal": 16,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "Phone-L4",
+    "specName": "Phone-Basic",
+    "stakeTotal": 164793,
+    "unstakeTotal": 1920
+  },
+  {
+    "spec": "Phone-L3",
+    "specName": "Phone-Standard",
+    "stakeTotal": 7877,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "Phone-L2",
+    "specName": "Phone-Advanced",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "Phone-L1",
+    "specName": "Phone-Premium",
+    "stakeTotal": 40,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "HE-L4",
+    "specName": "HE-Basic",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "HE-L3",
+    "specName": "HE-Standard",
+    "stakeTotal": 203997,
+    "unstakeTotal": 1452
+  },
+  {
+    "spec": "HE-L2",
+    "specName": "HE-Advanced",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "HE-L1",
+    "specName": "HE-Premium",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L1",
+    "specName": "T4",
+    "stakeTotal": 0,
+    "unstakeTotal": 5
+  },
+  {
+    "spec": "BM-L2",
+    "specName": "4070",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L3",
+    "specName": "4090",
+    "stakeTotal": 1,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L4",
+    "specName": "A100 80G",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L5",
+    "specName": "H100",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L6",
+    "specName": "L40S",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L7",
+    "specName": "T4x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L8",
+    "specName": "4070x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L9",
+    "specName": "4090x4",
+    "stakeTotal": 2,
+    "unstakeTotal": 24
+  },
+  {
+    "spec": "BM-L10",
+    "specName": "A100 80Gx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L11",
+    "specName": "H100x4",
+    "stakeTotal": 14,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L12",
+    "specName": "L40Sx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L13",
+    "specName": "T4x8",
+    "stakeTotal": 6,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L14",
+    "specName": "4070x8",
+    "stakeTotal": 360,
+    "unstakeTotal": 36
+  },
+  {
+    "spec": "BM-L15",
+    "specName": "4090x8",
+    "stakeTotal": 172,
+    "unstakeTotal": 107
+  },
+  {
+    "spec": "BM-L16",
+    "specName": "A100 80Gx8",
+    "stakeTotal": 51,
+    "unstakeTotal": 10
+  },
+  {
+    "spec": "BM-L17",
+    "specName": "H100x8",
+    "stakeTotal": 846,
+    "unstakeTotal": 228
+  },
+  {
+    "spec": "BM-L18",
+    "specName": "L40Sx8",
+    "stakeTotal": 1,
+    "unstakeTotal": 10
+  },
+  {
+    "spec": "BM-L19",
+    "specName": "A6000",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L20",
+    "specName": "A6000x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L21",
+    "specName": "A6000x8",
+    "stakeTotal": 2,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L22",
+    "specName": "3080",
+    "stakeTotal": 1,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L23",
+    "specName": "3090",
+    "stakeTotal": 2,
+    "unstakeTotal": 2
+  },
+  {
+    "spec": "BM-L24",
+    "specName": "4060",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L25",
+    "specName": "4080",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L26",
+    "specName": "A4000",
+    "stakeTotal": 1,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L27",
+    "specName": "A5000",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L28",
+    "specName": "8000",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L29",
+    "specName": "A10",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L30",
+    "specName": "A16",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L31",
+    "specName": "A40",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L32",
+    "specName": "H200",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L33",
+    "specName": "GB200",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L34",
+    "specName": "L40",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L35",
+    "specName": "L4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L36",
+    "specName": "TeslaP100",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L37",
+    "specName": "TeslaV10016G",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L38",
+    "specName": "TeslaV10032G",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L39",
+    "specName": "TeslaV100S",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L40",
+    "specName": "3080x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L41",
+    "specName": "3090x4",
+    "stakeTotal": 3,
+    "unstakeTotal": 2
+  },
+  {
+    "spec": "BM-L42",
+    "specName": "4060x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L43",
+    "specName": "4080x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L44",
+    "specName": "A4000x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L45",
+    "specName": "A5000x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L46",
+    "specName": "8000x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L47",
+    "specName": "A10x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L48",
+    "specName": "A16x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L49",
+    "specName": "A40x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L50",
+    "specName": "H200x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L51",
+    "specName": "GB200x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L52",
+    "specName": "L40x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L53",
+    "specName": "L4x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L54",
+    "specName": "TeslaP100x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L55",
+    "specName": "TeslaV10016Gx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L56",
+    "specName": "TeslaV10032Gx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L57",
+    "specName": "TeslaV100Sx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L58",
+    "specName": "3080x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L59",
+    "specName": "3090x8",
+    "stakeTotal": 1,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L60",
+    "specName": "4060x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L61",
+    "specName": "4080x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L62",
+    "specName": "A4000x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L63",
+    "specName": "A5000x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L64",
+    "specName": "8000x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L65",
+    "specName": "A10x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L66",
+    "specName": "A16x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L67",
+    "specName": "A40x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L68",
+    "specName": "H200x8",
+    "stakeTotal": 82,
+    "unstakeTotal": 241
+  },
+  {
+    "spec": "BM-L69",
+    "specName": "GB200x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L70",
+    "specName": "L40x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L71",
+    "specName": "L4x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L72",
+    "specName": "TeslaP100x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L73",
+    "specName": "TeslaV10016Gx8",
+    "stakeTotal": 1,
+    "unstakeTotal": 2
+  },
+  {
+    "spec": "BM-L74",
+    "specName": "TeslaV10032Gx8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L75",
+    "specName": "TeslaV100Sx8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L76",
+    "specName": "L40x5",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L77",
+    "specName": "L40x7",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L78",
+    "specName": "T4x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L79",
+    "specName": "4070x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L80",
+    "specName": "4090x2",
+    "stakeTotal": 1,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L81",
+    "specName": "A100 80Gx2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L82",
+    "specName": "H100x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L83",
+    "specName": "L40Sx2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L84",
+    "specName": "A6000x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L85",
+    "specName": "3080x2",
+    "stakeTotal": 47,
+    "unstakeTotal": 33
+  },
+  {
+    "spec": "BM-L86",
+    "specName": "3090x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L87",
+    "specName": "4060x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L88",
+    "specName": "4080x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L89",
+    "specName": "A4000x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L90",
+    "specName": "A5000x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L91",
+    "specName": "8000x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L92",
+    "specName": "A10x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L93",
+    "specName": "A16x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L94",
+    "specName": "A40x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L95",
+    "specName": "H200x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L96",
+    "specName": "GB200x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L97",
+    "specName": "L40x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L98",
+    "specName": "L4x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L99",
+    "specName": "TeslaP100x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L100",
+    "specName": "TeslaV10016Gx2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L101",
+    "specName": "TeslaV10032Gx2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L102",
+    "specName": "TeslaV100Sx2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L103",
+    "specName": "A100 40G",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L104",
+    "specName": "A100 40Gx4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L105",
+    "specName": "A100 40Gx8",
+    "stakeTotal": 0,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L106",
+    "specName": "ADA A6000",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L107",
+    "specName": "ADA A6000x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L108",
+    "specName": "ADA A6000x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L109",
+    "specName": "RK3588",
+    "stakeTotal": 4800,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L110",
+    "specName": "Snapdragon 865",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L111",
+    "specName": "4090x10",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L112",
+    "specName": "B200",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L113",
+    "specName": "B200x2",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L114",
+    "specName": "B200x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L115",
+    "specName": "B200x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L116",
+    "specName": "5090",
+    "stakeTotal": 0,
+    "unstakeTotal": 2
+  },
+  {
+    "spec": "BM-L117",
+    "specName": "5090x2",
+    "stakeTotal": 11,
+    "unstakeTotal": 1
+  },
+  {
+    "spec": "BM-L118",
+    "specName": "5090x4",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L119",
+    "specName": "5090x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L120",
+    "specName": "B300x8",
+    "stakeTotal": 0,
+    "unstakeTotal": 0
+  },
+  {
+    "spec": "BM-L121",
+    "specName": "5090x10",
+    "stakeTotal": 1,
+    "unstakeTotal": 0
+  }
+]

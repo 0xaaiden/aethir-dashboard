@@ -1,0 +1,13 @@
+{
+  "numberCheckerNodes": 42132,
+  "numberDelegatedCheckers": 86750,
+  "dailyChecksConducted": 1057101,
+  "totalRunningHours": 163423710,
+  "rewardDistributed": {
+    "total": 2457296153.282763,
+    "bonusRewardTotal": 656249999.9991709,
+    "baseRewardTotal": 1551923076.833592,
+    "airdropRewardTotal": 249123076.45
+  },
+  "timestamp": "17:00:19.862+08:00"
+}

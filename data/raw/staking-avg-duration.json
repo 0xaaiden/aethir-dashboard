@@ -1,0 +1,3470 @@
+{
+  "timestamp": "17:00:23.548+08:00",
+  "data": [
+    {
+      "id": "677cef5548bb50757eac0bfc",
+      "day": "2024-06-12T00:00:00.000Z",
+      "averageStakeDurationAI": 316.8298671882633,
+      "averageStakeDurationGaming": 282.5916689814815,
+      "unixTimestamp": 1718150400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bfb",
+      "day": "2024-06-13T00:00:00.000Z",
+      "averageStakeDurationAI": 392.4290640304558,
+      "averageStakeDurationGaming": 361.3338749383886,
+      "unixTimestamp": 1718236800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bfa",
+      "day": "2024-06-14T00:00:00.000Z",
+      "averageStakeDurationAI": 597.9947775524417,
+      "averageStakeDurationGaming": 487.4570731289729,
+      "unixTimestamp": 1718323200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf9",
+      "day": "2024-06-15T00:00:00.000Z",
+      "averageStakeDurationAI": 546.8968721645842,
+      "averageStakeDurationGaming": 488.7130005390673,
+      "unixTimestamp": 1718409600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf8",
+      "day": "2024-06-16T00:00:00.000Z",
+      "averageStakeDurationAI": 493.7398856981986,
+      "averageStakeDurationGaming": 572.3875252092835,
+      "unixTimestamp": 1718496000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf7",
+      "day": "2024-06-17T00:00:00.000Z",
+      "averageStakeDurationAI": 686.5645949074076,
+      "averageStakeDurationGaming": 527.4620369560994,
+      "unixTimestamp": 1718582400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf6",
+      "day": "2024-06-18T00:00:00.000Z",
+      "averageStakeDurationAI": 698.5126987721416,
+      "averageStakeDurationGaming": 672.3967412252365,
+      "unixTimestamp": 1718668800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf5",
+      "day": "2024-06-19T00:00:00.000Z",
+      "averageStakeDurationAI": 566.2660081376482,
+      "averageStakeDurationGaming": 529.6917290343914,
+      "unixTimestamp": 1718755200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf4",
+      "day": "2024-06-20T00:00:00.000Z",
+      "averageStakeDurationAI": 927.4496851344957,
+      "averageStakeDurationGaming": 946.7054501308376,
+      "unixTimestamp": 1718841600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf3",
+      "day": "2024-06-21T00:00:00.000Z",
+      "averageStakeDurationAI": 684.6045264694042,
+      "averageStakeDurationGaming": 568.9073538237311,
+      "unixTimestamp": 1718928000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf2",
+      "day": "2024-06-22T00:00:00.000Z",
+      "averageStakeDurationAI": 665.9390572554975,
+      "averageStakeDurationGaming": 615.8371840277777,
+      "unixTimestamp": 1719014400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf1",
+      "day": "2024-06-23T00:00:00.000Z",
+      "averageStakeDurationAI": 563.6410743760064,
+      "averageStakeDurationGaming": 626.1260765964955,
+      "unixTimestamp": 1719100800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bf0",
+      "day": "2024-06-24T00:00:00.000Z",
+      "averageStakeDurationAI": 633.4278801638177,
+      "averageStakeDurationGaming": 546.8793676346805,
+      "unixTimestamp": 1719187200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bef",
+      "day": "2024-06-25T00:00:00.000Z",
+      "averageStakeDurationAI": 565.5509768518519,
+      "averageStakeDurationGaming": 520.4092372209537,
+      "unixTimestamp": 1719273600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bee",
+      "day": "2024-06-26T00:00:00.000Z",
+      "averageStakeDurationAI": 785.2744705534022,
+      "averageStakeDurationGaming": 568.4236260319057,
+      "unixTimestamp": 1719360000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bed",
+      "day": "2024-06-27T00:00:00.000Z",
+      "averageStakeDurationAI": 811.9169619922338,
+      "averageStakeDurationGaming": 780.5809621913578,
+      "unixTimestamp": 1719446400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bec",
+      "day": "2024-06-28T00:00:00.000Z",
+      "averageStakeDurationAI": 852.3538633182604,
+      "averageStakeDurationGaming": 632.0337495836661,
+      "unixTimestamp": 1719532800000
+    },
+    {
+      "id": "677cef5548bb50757eac0beb",
+      "day": "2024-06-29T00:00:00.000Z",
+      "averageStakeDurationAI": 763.9784131335286,
+      "averageStakeDurationGaming": 611.9530873842592,
+      "unixTimestamp": 1719619200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bea",
+      "day": "2024-06-30T00:00:00.000Z",
+      "averageStakeDurationAI": 675.3856422047046,
+      "averageStakeDurationGaming": 542.4508423353909,
+      "unixTimestamp": 1719705600000
+    },
+    {
+      "id": "677cef5548bb50757eac0be9",
+      "day": "2024-07-01T00:00:00.000Z",
+      "averageStakeDurationAI": 950.9300433201056,
+      "averageStakeDurationGaming": 498.4170172237914,
+      "unixTimestamp": 1719792000000
+    },
+    {
+      "id": "677cef5548bb50757eac0be8",
+      "day": "2024-07-02T00:00:00.000Z",
+      "averageStakeDurationAI": 716.4494702635327,
+      "averageStakeDurationGaming": 536.8694907407408,
+      "unixTimestamp": 1719878400000
+    },
+    {
+      "id": "677cef5548bb50757eac0be7",
+      "day": "2024-07-03T00:00:00.000Z",
+      "averageStakeDurationAI": 880.9371906928479,
+      "averageStakeDurationGaming": 674.8334313271603,
+      "unixTimestamp": 1719964800000
+    },
+    {
+      "id": "677cef5548bb50757eac0be6",
+      "day": "2024-07-04T00:00:00.000Z",
+      "averageStakeDurationAI": 1004.185479261149,
+      "averageStakeDurationGaming": 956.4319878946569,
+      "unixTimestamp": 1720051200000
+    },
+    {
+      "id": "677cef5548bb50757eac0be5",
+      "day": "2024-07-05T00:00:00.000Z",
+      "averageStakeDurationAI": 856.4845298032407,
+      "averageStakeDurationGaming": 866.1004412615741,
+      "unixTimestamp": 1720137600000
+    },
+    {
+      "id": "677cef5548bb50757eac0be4",
+      "day": "2024-07-06T00:00:00.000Z",
+      "averageStakeDurationAI": 686.1766240976143,
+      "averageStakeDurationGaming": 691.9809080387206,
+      "unixTimestamp": 1720224000000
+    },
+    {
+      "id": "677cef5548bb50757eac0be3",
+      "day": "2024-07-07T00:00:00.000Z",
+      "averageStakeDurationAI": 650.6062471064814,
+      "averageStakeDurationGaming": 668.3323839464462,
+      "unixTimestamp": 1720310400000
+    },
+    {
+      "id": "677cef5548bb50757eac0be2",
+      "day": "2024-07-08T00:00:00.000Z",
+      "averageStakeDurationAI": 786.7774671296297,
+      "averageStakeDurationGaming": 706.5651538504966,
+      "unixTimestamp": 1720396800000
+    },
+    {
+      "id": "677cef5548bb50757eac0be1",
+      "day": "2024-07-09T00:00:00.000Z",
+      "averageStakeDurationAI": 806.401926557239,
+      "averageStakeDurationGaming": 837.474672426787,
+      "unixTimestamp": 1720483200000
+    },
+    {
+      "id": "677cef5548bb50757eac0be0",
+      "day": "2024-07-10T00:00:00.000Z",
+      "averageStakeDurationAI": 575.681603454416,
+      "averageStakeDurationGaming": 631.2677038817664,
+      "unixTimestamp": 1720569600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bdf",
+      "day": "2024-07-11T00:00:00.000Z",
+      "averageStakeDurationAI": 833.6303684413581,
+      "averageStakeDurationGaming": 682.0786082721877,
+      "unixTimestamp": 1720656000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bde",
+      "day": "2024-07-12T00:00:00.000Z",
+      "averageStakeDurationAI": 446.6961093304843,
+      "averageStakeDurationGaming": 514.8615507361869,
+      "unixTimestamp": 1720742400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bdd",
+      "day": "2024-07-13T00:00:00.000Z",
+      "averageStakeDurationAI": 640.1955306997571,
+      "averageStakeDurationGaming": 543.1965089104514,
+      "unixTimestamp": 1720828800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bdc",
+      "day": "2024-07-14T00:00:00.000Z",
+      "averageStakeDurationAI": 460.3407880892255,
+      "averageStakeDurationGaming": 291.1850775462962,
+      "unixTimestamp": 1720915200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bdb",
+      "day": "2024-07-15T00:00:00.000Z",
+      "averageStakeDurationAI": 573.0775115740742,
+      "averageStakeDurationGaming": 566.4415330387205,
+      "unixTimestamp": 1721001600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bda",
+      "day": "2024-07-16T00:00:00.000Z",
+      "averageStakeDurationAI": 665.3068431712964,
+      "averageStakeDurationGaming": 727.6638813058747,
+      "unixTimestamp": 1721088000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd9",
+      "day": "2024-07-17T00:00:00.000Z",
+      "averageStakeDurationAI": 596.1132662037036,
+      "averageStakeDurationGaming": 643.9240458118,
+      "unixTimestamp": 1721174400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd8",
+      "day": "2024-07-18T00:00:00.000Z",
+      "averageStakeDurationAI": 474.2389040242165,
+      "averageStakeDurationGaming": 525.7489449786327,
+      "unixTimestamp": 1721260800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd7",
+      "day": "2024-07-19T00:00:00.000Z",
+      "averageStakeDurationAI": 697.1884483024694,
+      "averageStakeDurationGaming": 752.8167802815573,
+      "unixTimestamp": 1721347200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd6",
+      "day": "2024-07-20T00:00:00.000Z",
+      "averageStakeDurationAI": 614.0027942251463,
+      "averageStakeDurationGaming": 669.8704619107746,
+      "unixTimestamp": 1721433600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd5",
+      "day": "2024-07-21T00:00:00.000Z",
+      "averageStakeDurationAI": 733.1097670088566,
+      "averageStakeDurationGaming": 652.8507457010583,
+      "unixTimestamp": 1721520000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd4",
+      "day": "2024-07-22T00:00:00.000Z",
+      "averageStakeDurationAI": 593.7627615740741,
+      "averageStakeDurationGaming": 463.4617777777777,
+      "unixTimestamp": 1721606400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd3",
+      "day": "2024-07-23T00:00:00.000Z",
+      "averageStakeDurationAI": 863.1620401455023,
+      "averageStakeDurationGaming": 589.7685746484269,
+      "unixTimestamp": 1721692800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd2",
+      "day": "2024-07-24T00:00:00.000Z",
+      "averageStakeDurationAI": 618.6406649387062,
+      "averageStakeDurationGaming": 589.0713932790549,
+      "unixTimestamp": 1721779200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd1",
+      "day": "2024-07-25T00:00:00.000Z",
+      "averageStakeDurationAI": 646.0067581018519,
+      "averageStakeDurationGaming": 759.1367560185188,
+      "unixTimestamp": 1721865600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bd0",
+      "day": "2024-07-26T00:00:00.000Z",
+      "averageStakeDurationAI": 465.0202044753087,
+      "averageStakeDurationGaming": 429.3080374999999,
+      "unixTimestamp": 1721952000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bcf",
+      "day": "2024-07-27T00:00:00.000Z",
+      "averageStakeDurationAI": 724.0529254062737,
+      "averageStakeDurationGaming": 558.4423122987117,
+      "unixTimestamp": 1722038400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bce",
+      "day": "2024-07-28T00:00:00.000Z",
+      "averageStakeDurationAI": 560.2156501242096,
+      "averageStakeDurationGaming": 379.2776829304955,
+      "unixTimestamp": 1722124800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bcd",
+      "day": "2024-07-29T00:00:00.000Z",
+      "averageStakeDurationAI": 595.6002141203704,
+      "averageStakeDurationGaming": 546.6166087962964,
+      "unixTimestamp": 1722211200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bcc",
+      "day": "2024-07-30T00:00:00.000Z",
+      "averageStakeDurationAI": 823.1744754806556,
+      "averageStakeDurationGaming": 530.0684982407405,
+      "unixTimestamp": 1722297600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bcb",
+      "day": "2024-07-31T00:00:00.000Z",
+      "averageStakeDurationAI": 873.4497534619792,
+      "averageStakeDurationGaming": 811.1975858796295,
+      "unixTimestamp": 1722384000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bca",
+      "day": "2024-08-01T00:00:00.000Z",
+      "averageStakeDurationAI": 714.7774938435776,
+      "averageStakeDurationGaming": 672.3319470579447,
+      "unixTimestamp": 1722470400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc9",
+      "day": "2024-08-02T00:00:00.000Z",
+      "averageStakeDurationAI": 789.1301778752437,
+      "averageStakeDurationGaming": 598.5314699074073,
+      "unixTimestamp": 1722556800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc8",
+      "day": "2024-08-03T00:00:00.000Z",
+      "averageStakeDurationAI": 746.9556775576807,
+      "averageStakeDurationGaming": 580.2394018179763,
+      "unixTimestamp": 1722643200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc7",
+      "day": "2024-08-04T00:00:00.000Z",
+      "averageStakeDurationAI": 737.2924919484702,
+      "averageStakeDurationGaming": 653.1212615740742,
+      "unixTimestamp": 1722729600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc6",
+      "day": "2024-08-05T00:00:00.000Z",
+      "averageStakeDurationAI": 625.9462231579985,
+      "averageStakeDurationGaming": 678.0459220679013,
+      "unixTimestamp": 1722816000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc5",
+      "day": "2024-08-06T00:00:00.000Z",
+      "averageStakeDurationAI": 697.5778537962963,
+      "averageStakeDurationGaming": 425.6735750661376,
+      "unixTimestamp": 1722902400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc4",
+      "day": "2024-08-07T00:00:00.000Z",
+      "averageStakeDurationAI": 769.7587230867915,
+      "averageStakeDurationGaming": 567.5371226851852,
+      "unixTimestamp": 1722988800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc3",
+      "day": "2024-08-08T00:00:00.000Z",
+      "averageStakeDurationAI": 1021.098935185185,
+      "averageStakeDurationGaming": 619.4871552938807,
+      "unixTimestamp": 1723075200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc2",
+      "day": "2024-08-09T00:00:00.000Z",
+      "averageStakeDurationAI": 848.1500649928776,
+      "averageStakeDurationGaming": 555.417011574074,
+      "unixTimestamp": 1723161600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc1",
+      "day": "2024-08-10T00:00:00.000Z",
+      "averageStakeDurationAI": 902.0840221560849,
+      "averageStakeDurationGaming": 768.0131978485839,
+      "unixTimestamp": 1723248000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bc0",
+      "day": "2024-08-11T00:00:00.000Z",
+      "averageStakeDurationAI": 715.653224675235,
+      "averageStakeDurationGaming": 467.2762615740741,
+      "unixTimestamp": 1723334400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bbf",
+      "day": "2024-08-12T00:00:00.000Z",
+      "averageStakeDurationAI": 853.5810060185186,
+      "averageStakeDurationGaming": 548.3039004629629,
+      "unixTimestamp": 1723420800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bbe",
+      "day": "2024-08-13T00:00:00.000Z",
+      "averageStakeDurationAI": 752.4933583917656,
+      "averageStakeDurationGaming": 463.8957186447813,
+      "unixTimestamp": 1723507200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bbd",
+      "day": "2024-08-14T00:00:00.000Z",
+      "averageStakeDurationAI": 888.0108669662305,
+      "averageStakeDurationGaming": 553.7696166087964,
+      "unixTimestamp": 1723593600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bbc",
+      "day": "2024-08-15T00:00:00.000Z",
+      "averageStakeDurationAI": 1000.455508044302,
+      "averageStakeDurationGaming": 583.9872835866529,
+      "unixTimestamp": 1723680000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bbb",
+      "day": "2024-08-16T00:00:00.000Z",
+      "averageStakeDurationAI": 1061.356726410298,
+      "averageStakeDurationGaming": 515.4274488500595,
+      "unixTimestamp": 1723766400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bba",
+      "day": "2024-08-17T00:00:00.000Z",
+      "averageStakeDurationAI": 829.4777323717944,
+      "averageStakeDurationGaming": 522.9091242283951,
+      "unixTimestamp": 1723852800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb9",
+      "day": "2024-08-18T00:00:00.000Z",
+      "averageStakeDurationAI": 946.4177956649831,
+      "averageStakeDurationGaming": 603.6652546296295,
+      "unixTimestamp": 1723939200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb8",
+      "day": "2024-08-19T00:00:00.000Z",
+      "averageStakeDurationAI": 822.49996958441,
+      "averageStakeDurationGaming": 765.483900462963,
+      "unixTimestamp": 1724025600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb7",
+      "day": "2024-08-20T00:00:00.000Z",
+      "averageStakeDurationAI": 860.6862024176954,
+      "averageStakeDurationGaming": 377.4459110449735,
+      "unixTimestamp": 1724112000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb6",
+      "day": "2024-08-21T00:00:00.000Z",
+      "averageStakeDurationAI": 780.1989401455024,
+      "averageStakeDurationGaming": 465.6060090488216,
+      "unixTimestamp": 1724198400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb5",
+      "day": "2024-08-22T00:00:00.000Z",
+      "averageStakeDurationAI": 1188.482381814032,
+      "averageStakeDurationGaming": 691.5930067431563,
+      "unixTimestamp": 1724284800000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb4",
+      "day": "2024-08-23T00:00:00.000Z",
+      "averageStakeDurationAI": 725.7553935185185,
+      "averageStakeDurationGaming": 313.534280579922,
+      "unixTimestamp": 1724371200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb3",
+      "day": "2024-08-24T00:00:00.000Z",
+      "averageStakeDurationAI": 864.0143865740739,
+      "averageStakeDurationGaming": 785.7891087962963,
+      "unixTimestamp": 1724457600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb2",
+      "day": "2024-08-25T00:00:00.000Z",
+      "averageStakeDurationAI": 767.7672000125124,
+      "averageStakeDurationGaming": 592.1812555354267,
+      "unixTimestamp": 1724544000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb1",
+      "day": "2024-08-26T00:00:00.000Z",
+      "averageStakeDurationAI": 777.4414004629631,
+      "averageStakeDurationGaming": 753.5069957010583,
+      "unixTimestamp": 1724630400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bb0",
+      "day": "2024-08-27T00:00:00.000Z",
+      "averageStakeDurationAI": 846.6921874999999,
+      "averageStakeDurationGaming": 631.0219282407407,
+      "unixTimestamp": 1724716800000
+    },
+    {
+      "id": "677cef5548bb50757eac0baf",
+      "day": "2024-08-28T00:00:00.000Z",
+      "averageStakeDurationAI": 872.0186921296295,
+      "averageStakeDurationGaming": 916.737851080247,
+      "unixTimestamp": 1724803200000
+    },
+    {
+      "id": "677cef5548bb50757eac0bae",
+      "day": "2024-08-29T00:00:00.000Z",
+      "averageStakeDurationAI": 965.9173211387938,
+      "averageStakeDurationGaming": 745.4350949074075,
+      "unixTimestamp": 1724889600000
+    },
+    {
+      "id": "677cef5548bb50757eac0bad",
+      "day": "2024-08-30T00:00:00.000Z",
+      "averageStakeDurationAI": 949.6218865740741,
+      "averageStakeDurationGaming": 694.8361597222222,
+      "unixTimestamp": 1724976000000
+    },
+    {
+      "id": "677cef5548bb50757eac0bac",
+      "day": "2024-08-31T00:00:00.000Z",
+      "averageStakeDurationAI": 937.0993117877495,
+      "averageStakeDurationGaming": 730.3339560185184,
+      "unixTimestamp": 1725062400000
+    },
+    {
+      "id": "677cef5548bb50757eac0bab",
+      "day": "2024-09-01T00:00:00.000Z",
+      "averageStakeDurationAI": 822.0704902974784,
+      "averageStakeDurationGaming": 463.3730671296297,
+      "unixTimestamp": 1725148800000
+    },
+    {
+      "id": "677cef5548bb50757eac0baa",
+      "day": "2024-09-02T00:00:00.000Z",
+      "averageStakeDurationAI": 897.3704224537036,
+      "averageStakeDurationGaming": 685.2869405864197,
+      "unixTimestamp": 1725235200000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba9",
+      "day": "2024-09-03T00:00:00.000Z",
+      "averageStakeDurationAI": 705.0158845899471,
+      "averageStakeDurationGaming": 503.1851244212963,
+      "unixTimestamp": 1725321600000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba8",
+      "day": "2024-09-04T00:00:00.000Z",
+      "averageStakeDurationAI": 1006.771078703704,
+      "averageStakeDurationGaming": 682.5679282407407,
+      "unixTimestamp": 1725408000000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba7",
+      "day": "2024-09-05T00:00:00.000Z",
+      "averageStakeDurationAI": 1072.16393870773,
+      "averageStakeDurationGaming": 896.3252893518518,
+      "unixTimestamp": 1725494400000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba6",
+      "day": "2024-09-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1133.286428240741,
+      "averageStakeDurationGaming": 980.6889930555557,
+      "unixTimestamp": 1725580800000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba5",
+      "day": "2024-09-07T00:00:00.000Z",
+      "averageStakeDurationAI": 914.2964295327304,
+      "averageStakeDurationGaming": 1010.263035078347,
+      "unixTimestamp": 1725667200000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba4",
+      "day": "2024-09-08T00:00:00.000Z",
+      "averageStakeDurationAI": 805.9791884033424,
+      "averageStakeDurationGaming": 72.6514525462963,
+      "unixTimestamp": 1725753600000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba3",
+      "day": "2024-09-09T00:00:00.000Z",
+      "averageStakeDurationAI": 1000.136925154321,
+      "averageStakeDurationGaming": 123.8107368827161,
+      "unixTimestamp": 1725840000000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba2",
+      "day": "2024-09-10T00:00:00.000Z",
+      "averageStakeDurationAI": 507.7484517450142,
+      "averageStakeDurationGaming": 805.6920486111111,
+      "unixTimestamp": 1725926400000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba1",
+      "day": "2024-09-11T00:00:00.000Z",
+      "averageStakeDurationAI": 786.4270802875244,
+      "averageStakeDurationGaming": 509.7908969907407,
+      "unixTimestamp": 1726012800000
+    },
+    {
+      "id": "677cef5548bb50757eac0ba0",
+      "day": "2024-09-12T00:00:00.000Z",
+      "averageStakeDurationAI": 1024.80693957115,
+      "averageStakeDurationGaming": 645.3473263888889,
+      "unixTimestamp": 1726099200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9f",
+      "day": "2024-09-13T00:00:00.000Z",
+      "averageStakeDurationAI": 529.5142329545454,
+      "averageStakeDurationGaming": 384.0511524470899,
+      "unixTimestamp": 1726185600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9e",
+      "day": "2024-09-14T00:00:00.000Z",
+      "averageStakeDurationAI": 887.6703091931214,
+      "averageStakeDurationGaming": 471.8187692901235,
+      "unixTimestamp": 1726272000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9d",
+      "day": "2024-09-15T00:00:00.000Z",
+      "averageStakeDurationAI": 700.7302650462964,
+      "averageStakeDurationGaming": 542.5980439814815,
+      "unixTimestamp": 1726358400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9c",
+      "day": "2024-09-16T00:00:00.000Z",
+      "averageStakeDurationAI": 847.217585648148,
+      "averageStakeDurationGaming": 582.2897893518518,
+      "unixTimestamp": 1726444800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9b",
+      "day": "2024-09-17T00:00:00.000Z",
+      "averageStakeDurationAI": 1239.979743716931,
+      "averageStakeDurationGaming": 717.3692824074075,
+      "unixTimestamp": 1726531200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b9a",
+      "day": "2024-09-18T00:00:00.000Z",
+      "averageStakeDurationAI": 871.55206404321,
+      "averageStakeDurationGaming": 91.6522337962963,
+      "unixTimestamp": 1726617600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b99",
+      "day": "2024-09-19T00:00:00.000Z",
+      "averageStakeDurationAI": 1094.439113425926,
+      "averageStakeDurationGaming": 1392.891956018519,
+      "unixTimestamp": 1726704000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b98",
+      "day": "2024-09-20T00:00:00.000Z",
+      "averageStakeDurationAI": 801.4667666245791,
+      "averageStakeDurationGaming": 33.51521990740741,
+      "unixTimestamp": 1726790400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b97",
+      "day": "2024-09-21T00:00:00.000Z",
+      "averageStakeDurationAI": 1133.406785078348,
+      "averageStakeDurationGaming": 1019.506863425926,
+      "unixTimestamp": 1726876800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b96",
+      "day": "2024-09-22T00:00:00.000Z",
+      "averageStakeDurationAI": 1064.105441468254,
+      "averageStakeDurationGaming": 481.6056597222221,
+      "unixTimestamp": 1726963200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b95",
+      "day": "2024-09-23T00:00:00.000Z",
+      "averageStakeDurationAI": 1086.148548611111,
+      "averageStakeDurationGaming": 30.88487268518519,
+      "unixTimestamp": 1727049600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b94",
+      "day": "2024-09-24T00:00:00.000Z",
+      "averageStakeDurationAI": 864.6673119212963,
+      "averageStakeDurationGaming": 1020.914733796296,
+      "unixTimestamp": 1727136000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b93",
+      "day": "2024-09-25T00:00:00.000Z",
+      "averageStakeDurationAI": 686.9248263888888,
+      "averageStakeDurationGaming": 245.6230902777778,
+      "unixTimestamp": 1727222400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b92",
+      "day": "2024-09-26T00:00:00.000Z",
+      "averageStakeDurationAI": 1072.434765625,
+      "averageStakeDurationGaming": 23.88515046296296,
+      "unixTimestamp": 1727308800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b91",
+      "day": "2024-09-27T00:00:00.000Z",
+      "averageStakeDurationAI": 828.8769467592592,
+      "averageStakeDurationGaming": 352.3062615740741,
+      "unixTimestamp": 1727395200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b90",
+      "day": "2024-09-28T00:00:00.000Z",
+      "averageStakeDurationAI": 802.5382318583121,
+      "averageStakeDurationGaming": 384.5944560185185,
+      "unixTimestamp": 1727481600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8f",
+      "day": "2024-09-29T00:00:00.000Z",
+      "averageStakeDurationAI": 731.2644380973715,
+      "averageStakeDurationGaming": 861.485412808642,
+      "unixTimestamp": 1727568000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8e",
+      "day": "2024-09-30T00:00:00.000Z",
+      "averageStakeDurationAI": 833.383564205653,
+      "averageStakeDurationGaming": 109.3077199074074,
+      "unixTimestamp": 1727654400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8d",
+      "day": "2024-10-01T00:00:00.000Z",
+      "averageStakeDurationAI": 1059.183723695286,
+      "averageStakeDurationGaming": 197.5427893518519,
+      "unixTimestamp": 1727740800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8c",
+      "day": "2024-10-02T00:00:00.000Z",
+      "averageStakeDurationAI": 798.2729224537037,
+      "averageStakeDurationGaming": 282.9054282407407,
+      "unixTimestamp": 1727827200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8b",
+      "day": "2024-10-03T00:00:00.000Z",
+      "averageStakeDurationAI": 746.570889842048,
+      "averageStakeDurationGaming": 413.5743568121693,
+      "unixTimestamp": 1727913600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b8a",
+      "day": "2024-10-04T00:00:00.000Z",
+      "averageStakeDurationAI": 909.5941361531984,
+      "averageStakeDurationGaming": 313.5312337962963,
+      "unixTimestamp": 1728000000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b89",
+      "day": "2024-10-05T00:00:00.000Z",
+      "averageStakeDurationAI": 875.3317607060186,
+      "averageStakeDurationGaming": 639.0782523148148,
+      "unixTimestamp": 1728086400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b88",
+      "day": "2024-10-06T00:00:00.000Z",
+      "averageStakeDurationAI": 606.8918349358975,
+      "averageStakeDurationGaming": 933.4049768518519,
+      "unixTimestamp": 1728172800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b87",
+      "day": "2024-10-07T00:00:00.000Z",
+      "averageStakeDurationAI": 622.4890492724868,
+      "averageStakeDurationGaming": 20.26021990740741,
+      "unixTimestamp": 1728259200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b86",
+      "day": "2024-10-08T00:00:00.000Z",
+      "averageStakeDurationAI": 922.7599718915344,
+      "averageStakeDurationGaming": 615.100474537037,
+      "unixTimestamp": 1728345600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b85",
+      "day": "2024-10-09T00:00:00.000Z",
+      "averageStakeDurationAI": 297.231511574074,
+      "averageStakeDurationGaming": 576.5782986111111,
+      "unixTimestamp": 1728432000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b84",
+      "day": "2024-10-10T00:00:00.000Z",
+      "averageStakeDurationAI": 999.5573522603488,
+      "averageStakeDurationGaming": 574.132682514245,
+      "unixTimestamp": 1728518400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b83",
+      "day": "2024-10-11T00:00:00.000Z",
+      "averageStakeDurationAI": 824.3351697530866,
+      "averageStakeDurationGaming": 326.2420023148148,
+      "unixTimestamp": 1728604800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b82",
+      "day": "2024-10-12T00:00:00.000Z",
+      "averageStakeDurationAI": 917.7556901455027,
+      "averageStakeDurationGaming": 309.8305671296296,
+      "unixTimestamp": 1728691200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b81",
+      "day": "2024-10-13T00:00:00.000Z",
+      "averageStakeDurationAI": 728.2822238756617,
+      "averageStakeDurationGaming": 875.5112218915344,
+      "unixTimestamp": 1728777600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b80",
+      "day": "2024-10-14T00:00:00.000Z",
+      "averageStakeDurationAI": 1089.786108796296,
+      "averageStakeDurationGaming": 938.2849189814815,
+      "unixTimestamp": 1728864000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7f",
+      "day": "2024-10-15T00:00:00.000Z",
+      "averageStakeDurationAI": 1212.151999421296,
+      "averageStakeDurationGaming": 717.8562307098765,
+      "unixTimestamp": 1728950400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7e",
+      "day": "2024-10-16T00:00:00.000Z",
+      "averageStakeDurationAI": 915.5016782407406,
+      "averageStakeDurationGaming": 716.9038695987655,
+      "unixTimestamp": 1729036800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7d",
+      "day": "2024-10-17T00:00:00.000Z",
+      "averageStakeDurationAI": 1126.953196097884,
+      "averageStakeDurationGaming": 983.2733564814815,
+      "unixTimestamp": 1729123200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7c",
+      "day": "2024-10-18T00:00:00.000Z",
+      "averageStakeDurationAI": 988.5395515046298,
+      "averageStakeDurationGaming": 633.2542637108262,
+      "unixTimestamp": 1729209600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7b",
+      "day": "2024-10-19T00:00:00.000Z",
+      "averageStakeDurationAI": 792.2225478059579,
+      "averageStakeDurationGaming": 773.8940162037038,
+      "unixTimestamp": 1729296000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b7a",
+      "day": "2024-10-20T00:00:00.000Z",
+      "averageStakeDurationAI": 861.3006337962964,
+      "averageStakeDurationGaming": 433.1762094907407,
+      "unixTimestamp": 1729382400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b79",
+      "day": "2024-10-21T00:00:00.000Z",
+      "averageStakeDurationAI": 627.5988938492064,
+      "averageStakeDurationGaming": 835.95488260582,
+      "unixTimestamp": 1729468800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b78",
+      "day": "2024-10-22T00:00:00.000Z",
+      "averageStakeDurationAI": 515.7568865740741,
+      "averageStakeDurationGaming": 524.1363078703704,
+      "unixTimestamp": 1729555200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b77",
+      "day": "2024-10-23T00:00:00.000Z",
+      "averageStakeDurationAI": 664.0737250243665,
+      "averageStakeDurationGaming": 611.0305393518519,
+      "unixTimestamp": 1729641600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b76",
+      "day": "2024-10-24T00:00:00.000Z",
+      "averageStakeDurationAI": 1067.216317129629,
+      "averageStakeDurationGaming": 713.6365046296296,
+      "unixTimestamp": 1729728000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b75",
+      "day": "2024-10-25T00:00:00.000Z",
+      "averageStakeDurationAI": 1051.389212962963,
+      "averageStakeDurationGaming": 629.3545486111111,
+      "unixTimestamp": 1729814400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b74",
+      "day": "2024-10-26T00:00:00.000Z",
+      "averageStakeDurationAI": 781.3591623677249,
+      "averageStakeDurationGaming": 609.2600115740742,
+      "unixTimestamp": 1729900800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b73",
+      "day": "2024-10-27T00:00:00.000Z",
+      "averageStakeDurationAI": 1152.551644715837,
+      "averageStakeDurationGaming": 430.7050578703704,
+      "unixTimestamp": 1729987200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b72",
+      "day": "2024-10-28T00:00:00.000Z",
+      "averageStakeDurationAI": 744.9834467592594,
+      "averageStakeDurationGaming": 475.6160433201059,
+      "unixTimestamp": 1730073600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b71",
+      "day": "2024-10-29T00:00:00.000Z",
+      "averageStakeDurationAI": 1008.75422210039,
+      "averageStakeDurationGaming": 515.222150462963,
+      "unixTimestamp": 1730160000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b70",
+      "day": "2024-10-30T00:00:00.000Z",
+      "averageStakeDurationAI": 764.728997685185,
+      "averageStakeDurationGaming": 604.840474537037,
+      "unixTimestamp": 1730246400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6f",
+      "day": "2024-10-31T00:00:00.000Z",
+      "averageStakeDurationAI": 1121.663853181639,
+      "averageStakeDurationGaming": 1219.555864748677,
+      "unixTimestamp": 1730332800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6e",
+      "day": "2024-11-01T00:00:00.000Z",
+      "averageStakeDurationAI": 1019.371993055556,
+      "averageStakeDurationGaming": 377.394994212963,
+      "unixTimestamp": 1730419200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6d",
+      "day": "2024-11-02T00:00:00.000Z",
+      "averageStakeDurationAI": 788.1841057769724,
+      "averageStakeDurationGaming": 645.7899736952862,
+      "unixTimestamp": 1730505600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6c",
+      "day": "2024-11-03T00:00:00.000Z",
+      "averageStakeDurationAI": 855.5460938591892,
+      "averageStakeDurationGaming": 755.1077060185186,
+      "unixTimestamp": 1730592000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6b",
+      "day": "2024-11-04T00:00:00.000Z",
+      "averageStakeDurationAI": 961.6429609204793,
+      "averageStakeDurationGaming": 914.2732914886038,
+      "unixTimestamp": 1730678400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b6a",
+      "day": "2024-11-05T00:00:00.000Z",
+      "averageStakeDurationAI": 915.6666928606237,
+      "averageStakeDurationGaming": 299.4973330026455,
+      "unixTimestamp": 1730764800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b69",
+      "day": "2024-11-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1142.746039351852,
+      "averageStakeDurationGaming": 1351.023483796296,
+      "unixTimestamp": 1730851200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b68",
+      "day": "2024-11-07T00:00:00.000Z",
+      "averageStakeDurationAI": 1072.205586069024,
+      "averageStakeDurationGaming": 983.2838541666666,
+      "unixTimestamp": 1730937600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b67",
+      "day": "2024-11-08T00:00:00.000Z",
+      "averageStakeDurationAI": 968.3957837962963,
+      "averageStakeDurationGaming": 550.6844968681917,
+      "unixTimestamp": 1731024000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b66",
+      "day": "2024-11-09T00:00:00.000Z",
+      "averageStakeDurationAI": 1284.494792275828,
+      "averageStakeDurationGaming": 911.8236308551199,
+      "unixTimestamp": 1731110400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b65",
+      "day": "2024-11-10T00:00:00.000Z",
+      "averageStakeDurationAI": 769.8822011165577,
+      "averageStakeDurationGaming": 774.2896566358024,
+      "unixTimestamp": 1731196800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b64",
+      "day": "2024-11-11T00:00:00.000Z",
+      "averageStakeDurationAI": 1009.397908399471,
+      "averageStakeDurationGaming": 1399.117719907407,
+      "unixTimestamp": 1731283200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b63",
+      "day": "2024-11-12T00:00:00.000Z",
+      "averageStakeDurationAI": 1119.581703493266,
+      "averageStakeDurationGaming": 1429.489594907408,
+      "unixTimestamp": 1731369600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b62",
+      "day": "2024-11-13T00:00:00.000Z",
+      "averageStakeDurationAI": 1151.459289351852,
+      "averageStakeDurationGaming": 1435.891122685185,
+      "unixTimestamp": 1731456000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b61",
+      "day": "2024-11-14T00:00:00.000Z",
+      "averageStakeDurationAI": 1282.826782407407,
+      "averageStakeDurationGaming": 1024.483126653439,
+      "unixTimestamp": 1731542400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b60",
+      "day": "2024-11-15T00:00:00.000Z",
+      "averageStakeDurationAI": 1179.197210648148,
+      "averageStakeDurationGaming": 1454.433831018519,
+      "unixTimestamp": 1731628800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5f",
+      "day": "2024-11-16T00:00:00.000Z",
+      "averageStakeDurationAI": 915.5801990740741,
+      "averageStakeDurationGaming": 784.368585648148,
+      "unixTimestamp": 1731715200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5e",
+      "day": "2024-11-17T00:00:00.000Z",
+      "averageStakeDurationAI": 856.0973032407408,
+      "averageStakeDurationGaming": 966.430273919753,
+      "unixTimestamp": 1731801600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5d",
+      "day": "2024-11-18T00:00:00.000Z",
+      "averageStakeDurationAI": 802.807572337963,
+      "averageStakeDurationGaming": 431.9055439814815,
+      "unixTimestamp": 1731888000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5c",
+      "day": "2024-11-19T00:00:00.000Z",
+      "averageStakeDurationAI": 814.3852640993264,
+      "averageStakeDurationGaming": 538.3760300925926,
+      "unixTimestamp": 1731974400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5b",
+      "day": "2024-11-20T00:00:00.000Z",
+      "averageStakeDurationAI": 782.8102430555556,
+      "averageStakeDurationGaming": 432.5781504629629,
+      "unixTimestamp": 1732060800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b5a",
+      "day": "2024-11-21T00:00:00.000Z",
+      "averageStakeDurationAI": 931.1636547364674,
+      "averageStakeDurationGaming": 1045.09630787037,
+      "unixTimestamp": 1732147200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b59",
+      "day": "2024-11-22T00:00:00.000Z",
+      "averageStakeDurationAI": 589.4724421296296,
+      "averageStakeDurationGaming": 0,
+      "unixTimestamp": 1732233600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b58",
+      "day": "2024-11-23T00:00:00.000Z",
+      "averageStakeDurationAI": 703.4799047364672,
+      "averageStakeDurationGaming": 894.8109282407407,
+      "unixTimestamp": 1732320000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b57",
+      "day": "2024-11-24T00:00:00.000Z",
+      "averageStakeDurationAI": 777.1485962301587,
+      "averageStakeDurationGaming": 332.6865195105821,
+      "unixTimestamp": 1732406400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b56",
+      "day": "2024-11-25T00:00:00.000Z",
+      "averageStakeDurationAI": 665.6637742003367,
+      "averageStakeDurationGaming": 484.9840547839506,
+      "unixTimestamp": 1732492800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b55",
+      "day": "2024-11-26T00:00:00.000Z",
+      "averageStakeDurationAI": 872.446900462963,
+      "averageStakeDurationGaming": 945.5528587962964,
+      "unixTimestamp": 1732579200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b54",
+      "day": "2024-11-27T00:00:00.000Z",
+      "averageStakeDurationAI": 839.6307677469136,
+      "averageStakeDurationGaming": 138.0109375,
+      "unixTimestamp": 1732665600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b53",
+      "day": "2024-11-28T00:00:00.000Z",
+      "averageStakeDurationAI": 982.4108782407409,
+      "averageStakeDurationGaming": 866.8831050084174,
+      "unixTimestamp": 1732752000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b52",
+      "day": "2024-11-29T00:00:00.000Z",
+      "averageStakeDurationAI": 790.9977996399177,
+      "averageStakeDurationGaming": 599.5566996082621,
+      "unixTimestamp": 1732838400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b51",
+      "day": "2024-11-30T00:00:00.000Z",
+      "averageStakeDurationAI": 809.524760678017,
+      "averageStakeDurationGaming": 917.7743598646723,
+      "unixTimestamp": 1732924800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b50",
+      "day": "2024-12-01T00:00:00.000Z",
+      "averageStakeDurationAI": 716.9720537551441,
+      "averageStakeDurationGaming": 600.0185671296296,
+      "unixTimestamp": 1733011200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4f",
+      "day": "2024-12-02T00:00:00.000Z",
+      "averageStakeDurationAI": 831.7170056216931,
+      "averageStakeDurationGaming": 30.79570601851852,
+      "unixTimestamp": 1733097600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4e",
+      "day": "2024-12-03T00:00:00.000Z",
+      "averageStakeDurationAI": 354.6289158950618,
+      "averageStakeDurationGaming": 374.4710185185185,
+      "unixTimestamp": 1733184000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4d",
+      "day": "2024-12-04T00:00:00.000Z",
+      "averageStakeDurationAI": 721.5367413720539,
+      "averageStakeDurationGaming": 28.39626157407407,
+      "unixTimestamp": 1733270400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4c",
+      "day": "2024-12-05T00:00:00.000Z",
+      "averageStakeDurationAI": 891.2867091049382,
+      "averageStakeDurationGaming": 452.0215393518519,
+      "unixTimestamp": 1733356800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4b",
+      "day": "2024-12-06T00:00:00.000Z",
+      "averageStakeDurationAI": 721.0034406928479,
+      "averageStakeDurationGaming": 425.4404803240741,
+      "unixTimestamp": 1733443200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b4a",
+      "day": "2024-12-07T00:00:00.000Z",
+      "averageStakeDurationAI": 879.7398192663816,
+      "averageStakeDurationGaming": 736.0617824074075,
+      "unixTimestamp": 1733529600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b49",
+      "day": "2024-12-08T00:00:00.000Z",
+      "averageStakeDurationAI": 714.8184452160493,
+      "averageStakeDurationGaming": 739.1643550084175,
+      "unixTimestamp": 1733616000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b48",
+      "day": "2024-12-09T00:00:00.000Z",
+      "averageStakeDurationAI": 1084.12931712963,
+      "averageStakeDurationGaming": 699.5672060185186,
+      "unixTimestamp": 1733702400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b47",
+      "day": "2024-12-10T00:00:00.000Z",
+      "averageStakeDurationAI": 1370.039664351852,
+      "averageStakeDurationGaming": 750.3774768518518,
+      "unixTimestamp": 1733788800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b46",
+      "day": "2024-12-11T00:00:00.000Z",
+      "averageStakeDurationAI": 819.5217563657407,
+      "averageStakeDurationGaming": 1027.668265542328,
+      "unixTimestamp": 1733875200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b45",
+      "day": "2024-12-12T00:00:00.000Z",
+      "averageStakeDurationAI": 842.628858796296,
+      "averageStakeDurationGaming": 785.5171544312169,
+      "unixTimestamp": 1733961600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b44",
+      "day": "2024-12-13T00:00:00.000Z",
+      "averageStakeDurationAI": 783.5778908475785,
+      "averageStakeDurationGaming": 794.6348379629629,
+      "unixTimestamp": 1734048000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b43",
+      "day": "2024-12-14T00:00:00.000Z",
+      "averageStakeDurationAI": 804.8466242283951,
+      "averageStakeDurationGaming": 609.2153171296296,
+      "unixTimestamp": 1734134400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b42",
+      "day": "2024-12-15T00:00:00.000Z",
+      "averageStakeDurationAI": 909.3600868055554,
+      "averageStakeDurationGaming": 736.5456464947091,
+      "unixTimestamp": 1734220800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b41",
+      "day": "2024-12-16T00:00:00.000Z",
+      "averageStakeDurationAI": 1198.926863425926,
+      "averageStakeDurationGaming": 385.8727199074074,
+      "unixTimestamp": 1734307200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b40",
+      "day": "2024-12-17T00:00:00.000Z",
+      "averageStakeDurationAI": 502.7426008597883,
+      "averageStakeDurationGaming": 15.92799768518518,
+      "unixTimestamp": 1734393600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3f",
+      "day": "2024-12-18T00:00:00.000Z",
+      "averageStakeDurationAI": 783.8119925682261,
+      "averageStakeDurationGaming": 296.7704282407407,
+      "unixTimestamp": 1734480000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3e",
+      "day": "2024-12-19T00:00:00.000Z",
+      "averageStakeDurationAI": 990.6642637108259,
+      "averageStakeDurationGaming": 640.7904560185185,
+      "unixTimestamp": 1734566400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3d",
+      "day": "2024-12-20T00:00:00.000Z",
+      "averageStakeDurationAI": 921.4707159391536,
+      "averageStakeDurationGaming": 914.4508726851851,
+      "unixTimestamp": 1734652800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3c",
+      "day": "2024-12-21T00:00:00.000Z",
+      "averageStakeDurationAI": 1138.316156018519,
+      "averageStakeDurationGaming": 466.6115393518519,
+      "unixTimestamp": 1734739200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3b",
+      "day": "2024-12-22T00:00:00.000Z",
+      "averageStakeDurationAI": 1105.560649928775,
+      "averageStakeDurationGaming": 669.7737615740741,
+      "unixTimestamp": 1734825600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b3a",
+      "day": "2024-12-23T00:00:00.000Z",
+      "averageStakeDurationAI": 1078.562418981481,
+      "averageStakeDurationGaming": 1397.758206018519,
+      "unixTimestamp": 1734912000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b39",
+      "day": "2024-12-24T00:00:00.000Z",
+      "averageStakeDurationAI": 878.2390294312166,
+      "averageStakeDurationGaming": 875.3376290954416,
+      "unixTimestamp": 1734998400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b38",
+      "day": "2024-12-25T00:00:00.000Z",
+      "averageStakeDurationAI": 1135.309253027065,
+      "averageStakeDurationGaming": 1049.70697337963,
+      "unixTimestamp": 1735084800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b37",
+      "day": "2024-12-26T00:00:00.000Z",
+      "averageStakeDurationAI": 985.2774505984644,
+      "averageStakeDurationGaming": 1136.156869212963,
+      "unixTimestamp": 1735171200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b36",
+      "day": "2024-12-27T00:00:00.000Z",
+      "averageStakeDurationAI": 1048.684688861656,
+      "averageStakeDurationGaming": 695.5493568121693,
+      "unixTimestamp": 1735257600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b35",
+      "day": "2024-12-28T00:00:00.000Z",
+      "averageStakeDurationAI": 921.6652662037037,
+      "averageStakeDurationGaming": 452.0722501361657,
+      "unixTimestamp": 1735344000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b34",
+      "day": "2024-12-29T00:00:00.000Z",
+      "averageStakeDurationAI": 923.5216980820109,
+      "averageStakeDurationGaming": 665.318964565527,
+      "unixTimestamp": 1735430400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b33",
+      "day": "2024-12-30T00:00:00.000Z",
+      "averageStakeDurationAI": 695.5618250661375,
+      "averageStakeDurationGaming": 13.0941087962963,
+      "unixTimestamp": 1735516800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b32",
+      "day": "2024-12-31T00:00:00.000Z",
+      "averageStakeDurationAI": 1019.46907203159,
+      "averageStakeDurationGaming": 13.15677083333333,
+      "unixTimestamp": 1735603200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b31",
+      "day": "2025-01-01T00:00:00.000Z",
+      "averageStakeDurationAI": 1026.996209490741,
+      "averageStakeDurationGaming": 519.8426736111111,
+      "unixTimestamp": 1735689600000
+    },
+    {
+      "id": "677cef5548bb50757eac0b30",
+      "day": "2025-01-02T00:00:00.000Z",
+      "averageStakeDurationAI": 1046.688115740741,
+      "averageStakeDurationGaming": 198.6571643518519,
+      "unixTimestamp": 1735776000000
+    },
+    {
+      "id": "677cef5548bb50757eac0b2f",
+      "day": "2025-01-03T00:00:00.000Z",
+      "averageStakeDurationAI": 981.8100190815818,
+      "averageStakeDurationGaming": 239.0826226851852,
+      "unixTimestamp": 1735862400000
+    },
+    {
+      "id": "677cef5548bb50757eac0b2e",
+      "day": "2025-01-04T00:00:00.000Z",
+      "averageStakeDurationAI": 796.128301256614,
+      "averageStakeDurationGaming": 667.1242939814815,
+      "unixTimestamp": 1735948800000
+    },
+    {
+      "id": "677cef5548bb50757eac0b2d",
+      "day": "2025-01-05T00:00:00.000Z",
+      "averageStakeDurationAI": 922.3004591049385,
+      "averageStakeDurationGaming": 721.2243171296295,
+      "unixTimestamp": 1736035200000
+    },
+    {
+      "id": "677cef5548bb50757eac0b2c",
+      "day": "2025-01-06T00:00:00.000Z",
+      "averageStakeDurationAI": 983.5111226851852,
+      "averageStakeDurationGaming": 1276.369872685185,
+      "unixTimestamp": 1736121600000
+    },
+    {
+      "id": "677de63264c2bc3d2314da73",
+      "day": "2025-01-07T00:00:00.000Z",
+      "averageStakeDurationAI": 892.2063893518518,
+      "averageStakeDurationGaming": 1203.480752314815,
+      "unixTimestamp": 1736208000000
+    },
+    {
+      "id": "677f13e37dddca1d150bc8c5",
+      "day": "2025-01-08T00:00:00.000Z",
+      "averageStakeDurationAI": 1056.896305433723,
+      "averageStakeDurationGaming": 1260.586435185185,
+      "unixTimestamp": 1736294400000
+    },
+    {
+      "id": "6780655cf0b8afeeea691f4c",
+      "day": "2025-01-09T00:00:00.000Z",
+      "averageStakeDurationAI": 1107.801596331909,
+      "averageStakeDurationGaming": 1192.405983796296,
+      "unixTimestamp": 1736380800000
+    },
+    {
+      "id": "6781b6ef8540138a07e99475",
+      "day": "2025-01-10T00:00:00.000Z",
+      "averageStakeDurationAI": 1052.844827465547,
+      "averageStakeDurationGaming": 458.6624768518519,
+      "unixTimestamp": 1736467200000
+    },
+    {
+      "id": "678308658540138a07e99532",
+      "day": "2025-01-11T00:00:00.000Z",
+      "averageStakeDurationAI": 801.0346827758882,
+      "averageStakeDurationGaming": 551.8489976851853,
+      "unixTimestamp": 1736553600000
+    },
+    {
+      "id": "678459eb8540138a07e9962f",
+      "day": "2025-01-12T00:00:00.000Z",
+      "averageStakeDurationAI": 779.1036550925927,
+      "averageStakeDurationGaming": 1008.824511574074,
+      "unixTimestamp": 1736640000000
+    },
+    {
+      "id": "6785ab688540138a07e996ea",
+      "day": "2025-01-13T00:00:00.000Z",
+      "averageStakeDurationAI": 873.1000326178449,
+      "averageStakeDurationGaming": 1019.951215277778,
+      "unixTimestamp": 1736726400000
+    },
+    {
+      "id": "6786fcdd8540138a07e997ab",
+      "day": "2025-01-14T00:00:00.000Z",
+      "averageStakeDurationAI": 807.3268224715101,
+      "averageStakeDurationGaming": 437.7665856481481,
+      "unixTimestamp": 1736812800000
+    },
+    {
+      "id": "67899fde8540138a07e9a06c",
+      "day": "2025-01-16T00:00:00.000Z",
+      "averageStakeDurationAI": 696.0660001361656,
+      "averageStakeDurationGaming": 813.7780991809117,
+      "unixTimestamp": 1736985600000
+    },
+    {
+      "id": "678af1678540138a07e9a165",
+      "day": "2025-01-17T00:00:00.000Z",
+      "averageStakeDurationAI": 544.6800999579125,
+      "averageStakeDurationGaming": 374.2894097222222,
+      "unixTimestamp": 1737072000000
+    },
+    {
+      "id": "678c42e28540138a07e9a242",
+      "day": "2025-01-18T00:00:00.000Z",
+      "averageStakeDurationAI": 704.0624421296296,
+      "averageStakeDurationGaming": 32.05112268518518,
+      "unixTimestamp": 1737158400000
+    },
+    {
+      "id": "678ee5e28540138a07e9a3fa",
+      "day": "2025-01-20T00:00:00.000Z",
+      "averageStakeDurationAI": 665.0552893518519,
+      "averageStakeDurationGaming": 30.77278935185185,
+      "unixTimestamp": 1737331200000
+    },
+    {
+      "id": "679037615afadb67afb848fa",
+      "day": "2025-01-21T00:00:00.000Z",
+      "averageStakeDurationAI": 530.7352719907408,
+      "averageStakeDurationGaming": 477.4358449074074,
+      "unixTimestamp": 1737417600000
+    },
+    {
+      "id": "6792da615afadb67afb85157",
+      "day": "2025-01-23T00:00:00.000Z",
+      "averageStakeDurationAI": 665.8160300925925,
+      "averageStakeDurationGaming": 769.7179837962963,
+      "unixTimestamp": 1737590400000
+    },
+    {
+      "id": "67942bec5afadb67afb85253",
+      "day": "2025-01-24T00:00:00.000Z",
+      "averageStakeDurationAI": 433.2174989478115,
+      "averageStakeDurationGaming": 768.4541087962963,
+      "unixTimestamp": 1737676800000
+    },
+    {
+      "id": "67a15ae95afadb67afb86178",
+      "day": "2025-02-03T00:00:00.000Z",
+      "averageStakeDurationAI": 769.5530393518518,
+      "averageStakeDurationGaming": 901.9017476851852,
+      "unixTimestamp": 1738540800000
+    },
+    {
+      "id": "67a54f5d72708832bdea22a3",
+      "day": "2025-02-06T00:00:00.000Z",
+      "averageStakeDurationAI": 908.0493325617284,
+      "averageStakeDurationGaming": 1110.18974537037,
+      "unixTimestamp": 1738800000000
+    },
+    {
+      "id": "67a7f25eab6f7fdd8e4dddd5",
+      "day": "2025-02-08T00:00:00.000Z",
+      "averageStakeDurationAI": 621.9703687169313,
+      "averageStakeDurationGaming": 1004.139969907407,
+      "unixTimestamp": 1738972800000
+    },
+    {
+      "id": "67abe6e7ab6f7fdd8e4de085",
+      "day": "2025-02-11T00:00:00.000Z",
+      "averageStakeDurationAI": 463.4978125,
+      "averageStakeDurationGaming": 570.6926967592593,
+      "unixTimestamp": 1739232000000
+    },
+    {
+      "id": "67ad385c767c5e68652ca70b",
+      "day": "2025-02-12T00:00:00.000Z",
+      "averageStakeDurationAI": 327.3215239197531,
+      "averageStakeDurationGaming": 961.7507986111112,
+      "unixTimestamp": 1739318400000
+    },
+    {
+      "id": "67ae89e0767c5e68652cae98",
+      "day": "2025-02-13T00:00:00.000Z",
+      "averageStakeDurationAI": 986.4666956018518,
+      "averageStakeDurationGaming": 1061.472333002645,
+      "unixTimestamp": 1739404800000
+    },
+    {
+      "id": "67b27e5d767c5e68652cb121",
+      "day": "2025-02-16T00:00:00.000Z",
+      "averageStakeDurationAI": 965.6848813657406,
+      "averageStakeDurationGaming": 893.0928748219374,
+      "unixTimestamp": 1739664000000
+    },
+    {
+      "id": "67b3cff5767c5e68652cb23a",
+      "day": "2025-02-17T00:00:00.000Z",
+      "averageStakeDurationAI": 378.7519560185186,
+      "averageStakeDurationGaming": 738.7020393518518,
+      "unixTimestamp": 1739750400000
+    },
+    {
+      "id": "67ba6763bdf06943a9be4995",
+      "day": "2025-02-22T00:00:00.000Z",
+      "averageStakeDurationAI": 373.0402430555555,
+      "averageStakeDurationGaming": 744.2614930555554,
+      "unixTimestamp": 1740182400000
+    },
+    {
+      "id": "67bd0a6ebdf06943a9be4b56",
+      "day": "2025-02-24T00:00:00.000Z",
+      "averageStakeDurationAI": 569.5557060185185,
+      "averageStakeDurationGaming": 910.3589467592595,
+      "unixTimestamp": 1740355200000
+    },
+    {
+      "id": "67c0feec4cd5c737d268de8c",
+      "day": "2025-02-27T00:00:00.000Z",
+      "averageStakeDurationAI": 772.3047060185185,
+      "averageStakeDurationGaming": 788.5358151455026,
+      "unixTimestamp": 1740614400000
+    },
+    {
+      "id": "67c7966f4cd5c737d268e229",
+      "day": "2025-03-04T00:00:00.000Z",
+      "averageStakeDurationAI": 809.3779282407407,
+      "averageStakeDurationGaming": 1187.269122685185,
+      "unixTimestamp": 1741046400000
+    },
+    {
+      "id": "67d4c562b14d9d67ab79458b",
+      "day": "2025-03-14T00:00:00.000Z",
+      "averageStakeDurationAI": 539.0604976851852,
+      "averageStakeDurationGaming": 1059.930619212963,
+      "unixTimestamp": 1741910400000
+    },
+    {
+      "id": "67d76865b14d9d67ab794702",
+      "day": "2025-03-16T00:00:00.000Z",
+      "averageStakeDurationAI": 316.0910763888888,
+      "averageStakeDurationGaming": 566.3912152777777,
+      "unixTimestamp": 1742083200000
+    },
+    {
+      "id": "67e345dcb5a072fdf3e3746d",
+      "day": "2025-03-25T00:00:00.000Z",
+      "averageStakeDurationAI": 270.0820177469136,
+      "averageStakeDurationGaming": 809.9122106481482,
+      "unixTimestamp": 1742860800000
+    },
+    {
+      "id": "67eb2edcb5a072fdf3e37f57",
+      "day": "2025-03-31T00:00:00.000Z",
+      "averageStakeDurationAI": 46.56172453703704,
+      "averageStakeDurationGaming": 977.260497685185,
+      "unixTimestamp": 1743379200000
+    },
+    {
+      "id": "67f318a484ccc96e52afba9b",
+      "day": "2025-04-06T00:00:00.000Z",
+      "averageStakeDurationAI": 407.120150462963,
+      "averageStakeDurationGaming": 842.644837962963,
+      "unixTimestamp": 1743897600000
+    },
+    {
+      "id": "67fb00de204fcb6a94b0f627",
+      "day": "2025-04-12T00:00:00.000Z",
+      "averageStakeDurationAI": 825.8332523148148,
+      "averageStakeDurationGaming": 521.3622337962962,
+      "unixTimestamp": 1744416000000
+    },
+    {
+      "id": "680198633fb9e3616751077c",
+      "day": "2025-04-17T00:00:00.000Z",
+      "averageStakeDurationAI": 867.7484375,
+      "averageStakeDurationGaming": 1025.023032407407,
+      "unixTimestamp": 1744848000000
+    },
+    {
+      "id": "68043b5f3fb9e361675108e5",
+      "day": "2025-04-19T00:00:00.000Z",
+      "averageStakeDurationAI": 1208.211331018519,
+      "averageStakeDurationGaming": 712.2614699074074,
+      "unixTimestamp": 1745020800000
+    },
+    {
+      "id": "68082fe13fb9e36167510b0e",
+      "day": "2025-04-22T00:00:00.000Z",
+      "averageStakeDurationAI": 599.8529976851852,
+      "averageStakeDurationGaming": 957.5468726851852,
+      "unixTimestamp": 1745280000000
+    },
+    {
+      "id": "681d47e69fd36e221ccd9f03",
+      "day": "2025-05-08T00:00:00.000Z",
+      "averageStakeDurationAI": 424.5553414351852,
+      "averageStakeDurationGaming": 1169.116742343305,
+      "unixTimestamp": 1746662400000
+    },
+    {
+      "id": "681feae5b29c6324ed9b958f",
+      "day": "2025-05-10T00:00:00.000Z",
+      "averageStakeDurationAI": 923.6853885582012,
+      "averageStakeDurationGaming": 1158.694126157407,
+      "unixTimestamp": 1746835200000
+    },
+    {
+      "id": "682530e686bdb85190a13af8",
+      "day": "2025-05-14T00:00:00.000Z",
+      "averageStakeDurationAI": 575.0267850783476,
+      "averageStakeDurationGaming": 817.1737754629629,
+      "unixTimestamp": 1747180800000
+    },
+    {
+      "id": "683a48eaaea2fa2e421e3bc0",
+      "day": "2025-05-30T00:00:00.000Z",
+      "averageStakeDurationAI": 647.2854143518518,
+      "averageStakeDurationGaming": 794.7804709757834,
+      "unixTimestamp": 1748563200000
+    },
+    {
+      "id": "683b9a60aea2fa2e421e3c60",
+      "day": "2025-05-31T00:00:00.000Z",
+      "averageStakeDurationAI": 621.350164351852,
+      "averageStakeDurationGaming": 852.119979522792,
+      "unixTimestamp": 1748649600000
+    },
+    {
+      "id": "683cebe8aea2fa2e421e3d29",
+      "day": "2025-06-01T00:00:00.000Z",
+      "averageStakeDurationAI": 94.7959837962963,
+      "averageStakeDurationGaming": 859.3402025462963,
+      "unixTimestamp": 1748736000000
+    },
+    {
+      "id": "683e3d5faea2fa2e421e3ddd",
+      "day": "2025-06-02T00:00:00.000Z",
+      "averageStakeDurationAI": 723.5556018518519,
+      "averageStakeDurationGaming": 995.5144930555556,
+      "unixTimestamp": 1748822400000
+    },
+    {
+      "id": "6853555faea2fa2e421e58a8",
+      "day": "2025-06-18T00:00:00.000Z",
+      "averageStakeDurationAI": 693.515150462963,
+      "averageStakeDurationGaming": 889.1168007897604,
+      "unixTimestamp": 1750204800000
+    },
+    {
+      "id": "6855f8f82b76f7300f89e5f7",
+      "day": "2025-06-20T00:00:00.000Z",
+      "averageStakeDurationAI": 68.43390046296295,
+      "averageStakeDurationGaming": 836.0963922930284,
+      "unixTimestamp": 1750377600000
+    },
+    {
+      "id": "685749e32b76f7300f89e691",
+      "day": "2025-06-21T00:00:00.000Z",
+      "averageStakeDurationAI": 499.4252298280423,
+      "averageStakeDurationGaming": 871.817543625356,
+      "unixTimestamp": 1750464000000
+    },
+    {
+      "id": "68686d6495626c94e22af050",
+      "day": "2025-07-04T00:00:00.000Z",
+      "averageStakeDurationAI": 565.4900393518518,
+      "averageStakeDurationGaming": 914.3728949074073,
+      "unixTimestamp": 1751587200000
+    },
+    {
+      "id": "68686d64432f9661957075ba",
+      "day": "2025-07-04T00:00:00.000Z",
+      "averageStakeDurationAI": 565.4900393518518,
+      "averageStakeDurationGaming": 914.3728949074073,
+      "unixTimestamp": 1751587200000
+    },
+    {
+      "id": "68686d643211a606e3c1ee27",
+      "day": "2025-07-04T00:00:00.000Z",
+      "averageStakeDurationAI": 565.4900393518518,
+      "averageStakeDurationGaming": 914.3728949074073,
+      "unixTimestamp": 1751587200000
+    },
+    {
+      "id": "686c61f595626c94e22af297",
+      "day": "2025-07-07T00:00:00.000Z",
+      "averageStakeDurationAI": 207.7654282407408,
+      "averageStakeDurationGaming": 619.5849818121693,
+      "unixTimestamp": 1751846400000
+    },
+    {
+      "id": "6871a7e719be53f90e0e9fca",
+      "day": "2025-07-11T00:00:00.000Z",
+      "averageStakeDurationAI": 239.8681365740741,
+      "averageStakeDurationGaming": 769.620759437322,
+      "unixTimestamp": 1752192000000
+    },
+    {
+      "id": "6871a7e7b0ca8b0af5a6d192",
+      "day": "2025-07-11T00:00:00.000Z",
+      "averageStakeDurationAI": 239.8681365740741,
+      "averageStakeDurationGaming": 769.620759437322,
+      "unixTimestamp": 1752192000000
+    },
+    {
+      "id": "6876ede3b0ca8b0af5a6d83f",
+      "day": "2025-07-15T00:00:00.000Z",
+      "averageStakeDurationAI": 561.5821226851853,
+      "averageStakeDurationGaming": 740.2051397792025,
+      "unixTimestamp": 1752537600000
+    },
+    {
+      "id": "687d85660f93e2d04aafca01",
+      "day": "2025-07-20T00:00:00.000Z",
+      "averageStakeDurationAI": 747.8318171296296,
+      "averageStakeDurationGaming": 897.2053356481481,
+      "unixTimestamp": 1752969600000
+    },
+    {
+      "id": "687d856680ce754c530fb587",
+      "day": "2025-07-20T00:00:00.000Z",
+      "averageStakeDurationAI": 747.8318171296296,
+      "averageStakeDurationGaming": 897.2053356481481,
+      "unixTimestamp": 1752969600000
+    },
+    {
+      "id": "687ed72ae63eb63b2d5fb886",
+      "day": "2025-07-21T00:00:00.000Z",
+      "averageStakeDurationAI": 555.6775810185185,
+      "averageStakeDurationGaming": 991.7070671296296,
+      "unixTimestamp": 1753056000000
+    },
+    {
+      "id": "688028cee63eb63b2d5fb9df",
+      "day": "2025-07-22T00:00:00.000Z",
+      "averageStakeDurationAI": 822.9741319444444,
+      "averageStakeDurationGaming": 890.6114930555556,
+      "unixTimestamp": 1753142400000
+    },
+    {
+      "id": "688028ce15e81cbebb110563",
+      "day": "2025-07-22T00:00:00.000Z",
+      "averageStakeDurationAI": 822.9741319444444,
+      "averageStakeDurationGaming": 890.6114930555556,
+      "unixTimestamp": 1753142400000
+    },
+    {
+      "id": "68817a15e63eb63b2d5fbb20",
+      "day": "2025-07-23T00:00:00.000Z",
+      "averageStakeDurationAI": 140.7193171296296,
+      "averageStakeDurationGaming": 684.6430869708995,
+      "unixTimestamp": 1753228800000
+    },
+    {
+      "id": "68817a1615e81cbebb11061a",
+      "day": "2025-07-23T00:00:00.000Z",
+      "averageStakeDurationAI": 140.7193171296296,
+      "averageStakeDurationGaming": 684.6430869708995,
+      "unixTimestamp": 1753228800000
+    },
+    {
+      "id": "6882cb5f15e81cbebb1110d6",
+      "day": "2025-07-24T00:00:00.000Z",
+      "averageStakeDurationAI": 286.617400462963,
+      "averageStakeDurationGaming": 936.846914351852,
+      "unixTimestamp": 1753315200000
+    },
+    {
+      "id": "6882cb5fe63eb63b2d5fbd17",
+      "day": "2025-07-24T00:00:00.000Z",
+      "averageStakeDurationAI": 286.617400462963,
+      "averageStakeDurationGaming": 936.846914351852,
+      "unixTimestamp": 1753315200000
+    },
+    {
+      "id": "68841d03e63eb63b2d5fbe2b",
+      "day": "2025-07-25T00:00:00.000Z",
+      "averageStakeDurationAI": 1125.892511574074,
+      "averageStakeDurationGaming": 1077.940906635803,
+      "unixTimestamp": 1753401600000
+    },
+    {
+      "id": "68841d0415e81cbebb11118b",
+      "day": "2025-07-25T00:00:00.000Z",
+      "averageStakeDurationAI": 1125.892511574074,
+      "averageStakeDurationGaming": 1077.940906635803,
+      "unixTimestamp": 1753401600000
+    },
+    {
+      "id": "68856e6615e81cbebb11123e",
+      "day": "2025-07-26T00:00:00.000Z",
+      "averageStakeDurationAI": 691.195601851852,
+      "averageStakeDurationGaming": 847.0184090099717,
+      "unixTimestamp": 1753488000000
+    },
+    {
+      "id": "68856e66e63eb63b2d5fbf46",
+      "day": "2025-07-26T00:00:00.000Z",
+      "averageStakeDurationAI": 691.195601851852,
+      "averageStakeDurationGaming": 847.0184090099717,
+      "unixTimestamp": 1753488000000
+    },
+    {
+      "id": "6886c00a15e81cbebb111302",
+      "day": "2025-07-27T00:00:00.000Z",
+      "averageStakeDurationAI": 463.8140393518519,
+      "averageStakeDurationGaming": 1084.819178240741,
+      "unixTimestamp": 1753574400000
+    },
+    {
+      "id": "6886c00ae63eb63b2d5fc07a",
+      "day": "2025-07-27T00:00:00.000Z",
+      "averageStakeDurationAI": 463.8140393518519,
+      "averageStakeDurationGaming": 1084.819178240741,
+      "unixTimestamp": 1753574400000
+    },
+    {
+      "id": "6888116315e81cbebb1113b6",
+      "day": "2025-07-28T00:00:00.000Z",
+      "averageStakeDurationAI": 508.8770949074074,
+      "averageStakeDurationGaming": 757.1585300925926,
+      "unixTimestamp": 1753660800000
+    },
+    {
+      "id": "68881164e2d22b9e2ab7ae01",
+      "day": "2025-07-28T00:00:00.000Z",
+      "averageStakeDurationAI": 508.8770949074074,
+      "averageStakeDurationGaming": 757.1585300925926,
+      "unixTimestamp": 1753660800000
+    },
+    {
+      "id": "6889631815e81cbebb11146a",
+      "day": "2025-07-29T00:00:00.000Z",
+      "averageStakeDurationAI": 169.9941782407408,
+      "averageStakeDurationGaming": 558.0643171296297,
+      "unixTimestamp": 1753747200000
+    },
+    {
+      "id": "688ab4e9e2d22b9e2ab7b065",
+      "day": "2025-07-30T00:00:00.000Z",
+      "averageStakeDurationAI": 1071.123206018518,
+      "averageStakeDurationGaming": 851.8838541666668,
+      "unixTimestamp": 1753833600000
+    },
+    {
+      "id": "688ab4ea15e81cbebb11151d",
+      "day": "2025-07-30T00:00:00.000Z",
+      "averageStakeDurationAI": 1071.123206018518,
+      "averageStakeDurationGaming": 851.8838541666668,
+      "unixTimestamp": 1753833600000
+    },
+    {
+      "id": "688c065ee2d22b9e2ab7b2aa",
+      "day": "2025-07-31T00:00:00.000Z",
+      "averageStakeDurationAI": 393.6513541666666,
+      "averageStakeDurationGaming": 864.0198553240741,
+      "unixTimestamp": 1753920000000
+    },
+    {
+      "id": "688d575fe2d22b9e2ab7b3b6",
+      "day": "2025-08-01T00:00:00.000Z",
+      "averageStakeDurationAI": 775.7859837962964,
+      "averageStakeDurationGaming": 776.4739158950619,
+      "unixTimestamp": 1754006400000
+    },
+    {
+      "id": "688d575f15e81cbebb1120aa",
+      "day": "2025-08-01T00:00:00.000Z",
+      "averageStakeDurationAI": 775.7859837962964,
+      "averageStakeDurationGaming": 776.4739158950619,
+      "unixTimestamp": 1754006400000
+    },
+    {
+      "id": "688ea98315e81cbebb11215f",
+      "day": "2025-08-02T00:00:00.000Z",
+      "averageStakeDurationAI": 911.9355671296297,
+      "averageStakeDurationGaming": 596.345150462963,
+      "unixTimestamp": 1754092800000
+    },
+    {
+      "id": "688ea983e2d22b9e2ab7b4ba",
+      "day": "2025-08-02T00:00:00.000Z",
+      "averageStakeDurationAI": 911.9355671296297,
+      "averageStakeDurationGaming": 596.345150462963,
+      "unixTimestamp": 1754092800000
+    },
+    {
+      "id": "688ffad2e2d22b9e2ab7b5d0",
+      "day": "2025-08-03T00:00:00.000Z",
+      "averageStakeDurationAI": 892.3272893518518,
+      "averageStakeDurationGaming": 872.5373958333334,
+      "unixTimestamp": 1754179200000
+    },
+    {
+      "id": "68914c4a17c83597ab51598f",
+      "day": "2025-08-04T00:00:00.000Z",
+      "averageStakeDurationAI": 496.7020671296295,
+      "averageStakeDurationGaming": 872.6433217592593,
+      "unixTimestamp": 1754265600000
+    },
+    {
+      "id": "68914c4a1cd0be3f9e1e6adb",
+      "day": "2025-08-04T00:00:00.000Z",
+      "averageStakeDurationAI": 496.7020671296295,
+      "averageStakeDurationGaming": 872.6433217592593,
+      "unixTimestamp": 1754265600000
+    },
+    {
+      "id": "68929d7a17c83597ab515b2e",
+      "day": "2025-08-05T00:00:00.000Z",
+      "averageStakeDurationAI": 386.340474537037,
+      "averageStakeDurationGaming": 798.7855532407408,
+      "unixTimestamp": 1754352000000
+    },
+    {
+      "id": "68929d7a1cd0be3f9e1e6b8d",
+      "day": "2025-08-05T00:00:00.000Z",
+      "averageStakeDurationAI": 386.340474537037,
+      "averageStakeDurationGaming": 798.7855532407408,
+      "unixTimestamp": 1754352000000
+    },
+    {
+      "id": "6893ef1117c83597ab515c05",
+      "day": "2025-08-06T00:00:00.000Z",
+      "averageStakeDurationAI": 740.2591782407408,
+      "averageStakeDurationGaming": 821.366519510582,
+      "unixTimestamp": 1754438400000
+    },
+    {
+      "id": "6893ef111cd0be3f9e1e6c41",
+      "day": "2025-08-06T00:00:00.000Z",
+      "averageStakeDurationAI": 740.2591782407408,
+      "averageStakeDurationGaming": 821.366519510582,
+      "unixTimestamp": 1754438400000
+    },
+    {
+      "id": "6895405d1cd0be3f9e1e770c",
+      "day": "2025-08-07T00:00:00.000Z",
+      "averageStakeDurationAI": 307.4314004629629,
+      "averageStakeDurationGaming": 692.384138558201,
+      "unixTimestamp": 1754524800000
+    },
+    {
+      "id": "6895405d17c83597ab515dc5",
+      "day": "2025-08-07T00:00:00.000Z",
+      "averageStakeDurationAI": 307.4314004629629,
+      "averageStakeDurationGaming": 692.384138558201,
+      "unixTimestamp": 1754524800000
+    },
+    {
+      "id": "689691fe1cd0be3f9e1e77c0",
+      "day": "2025-08-08T00:00:00.000Z",
+      "averageStakeDurationAI": 670.6595023148149,
+      "averageStakeDurationGaming": 617.6731176346801,
+      "unixTimestamp": 1754611200000
+    },
+    {
+      "id": "689691fee53663630636d92a",
+      "day": "2025-08-08T00:00:00.000Z",
+      "averageStakeDurationAI": 670.6595023148149,
+      "averageStakeDurationGaming": 617.6731176346801,
+      "unixTimestamp": 1754611200000
+    },
+    {
+      "id": "6897e3951cd0be3f9e1e7875",
+      "day": "2025-08-09T00:00:00.000Z",
+      "averageStakeDurationAI": 459.8302893518518,
+      "averageStakeDurationGaming": 856.9363078703705,
+      "unixTimestamp": 1754697600000
+    },
+    {
+      "id": "68993506e53663630636dc04",
+      "day": "2025-08-10T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 542.6129282407408,
+      "unixTimestamp": 1754784000000
+    },
+    {
+      "id": "689935061cd0be3f9e1e7939",
+      "day": "2025-08-10T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 542.6129282407408,
+      "unixTimestamp": 1754784000000
+    },
+    {
+      "id": "689a865ee53663630636dd15",
+      "day": "2025-08-11T00:00:00.000Z",
+      "averageStakeDurationAI": 790.5269560185186,
+      "averageStakeDurationGaming": 706.5361028439154,
+      "unixTimestamp": 1754870400000
+    },
+    {
+      "id": "689a865e3b2fe792f450b7b5",
+      "day": "2025-08-11T00:00:00.000Z",
+      "averageStakeDurationAI": 790.5269560185186,
+      "averageStakeDurationGaming": 706.5361028439154,
+      "unixTimestamp": 1754870400000
+    },
+    {
+      "id": "689bd7fc9aedfda1cdb7bdd7",
+      "day": "2025-08-12T00:00:00.000Z",
+      "averageStakeDurationAI": 218.2818171296296,
+      "averageStakeDurationGaming": 572.1357060185185,
+      "unixTimestamp": 1754956800000
+    },
+    {
+      "id": "689bd7fce53663630636de39",
+      "day": "2025-08-12T00:00:00.000Z",
+      "averageStakeDurationAI": 218.2818171296296,
+      "averageStakeDurationGaming": 572.1357060185185,
+      "unixTimestamp": 1754956800000
+    },
+    {
+      "id": "689d2968e53663630636df89",
+      "day": "2025-08-13T00:00:00.000Z",
+      "averageStakeDurationAI": 140.4278819444444,
+      "averageStakeDurationGaming": 1050.856168981481,
+      "unixTimestamp": 1755043200000
+    },
+    {
+      "id": "689d29699aedfda1cdb7bfa8",
+      "day": "2025-08-13T00:00:00.000Z",
+      "averageStakeDurationAI": 140.4278819444444,
+      "averageStakeDurationGaming": 1050.856168981481,
+      "unixTimestamp": 1755043200000
+    },
+    {
+      "id": "689e7b8c9aedfda1cdb7cb85",
+      "day": "2025-08-14T00:00:00.000Z",
+      "averageStakeDurationAI": 549.0428587962963,
+      "averageStakeDurationGaming": 1043.752789351852,
+      "unixTimestamp": 1755129600000
+    },
+    {
+      "id": "689e7b8ce53663630636e1d8",
+      "day": "2025-08-14T00:00:00.000Z",
+      "averageStakeDurationAI": 549.0428587962963,
+      "averageStakeDurationGaming": 1043.752789351852,
+      "unixTimestamp": 1755129600000
+    },
+    {
+      "id": "689fcca89aedfda1cdb7cd57",
+      "day": "2025-08-15T00:00:00.000Z",
+      "averageStakeDurationAI": 1055.66056712963,
+      "averageStakeDurationGaming": 749.9960300925926,
+      "unixTimestamp": 1755216000000
+    },
+    {
+      "id": "689fcca9e53663630636e3c6",
+      "day": "2025-08-15T00:00:00.000Z",
+      "averageStakeDurationAI": 1055.66056712963,
+      "averageStakeDurationGaming": 749.9960300925926,
+      "unixTimestamp": 1755216000000
+    },
+    {
+      "id": "68a11f2de53663630636e4ea",
+      "day": "2025-08-16T00:00:00.000Z",
+      "averageStakeDurationAI": 1080.841712962963,
+      "averageStakeDurationGaming": 930.2194039351853,
+      "unixTimestamp": 1755302400000
+    },
+    {
+      "id": "68a26fe4e53663630636e634",
+      "day": "2025-08-17T00:00:00.000Z",
+      "averageStakeDurationAI": 713.3739837962963,
+      "averageStakeDurationGaming": 701.5824189814814,
+      "unixTimestamp": 1755388800000
+    },
+    {
+      "id": "68a3c13d9aedfda1cdb7d2d8",
+      "day": "2025-08-18T00:00:00.000Z",
+      "averageStakeDurationAI": 709.4849421296296,
+      "averageStakeDurationGaming": 1050.601956018519,
+      "unixTimestamp": 1755475200000
+    },
+    {
+      "id": "68a512fe85cccb0bfec1e40a",
+      "day": "2025-08-19T00:00:00.000Z",
+      "averageStakeDurationAI": 822.7891782407409,
+      "averageStakeDurationGaming": 1076.965206018519,
+      "unixTimestamp": 1755561600000
+    },
+    {
+      "id": "68a512fe9aedfda1cdb7d4a9",
+      "day": "2025-08-19T00:00:00.000Z",
+      "averageStakeDurationAI": 822.7891782407409,
+      "averageStakeDurationGaming": 1076.965206018519,
+      "unixTimestamp": 1755561600000
+    },
+    {
+      "id": "68a663f59aedfda1cdb7d67a",
+      "day": "2025-08-20T00:00:00.000Z",
+      "averageStakeDurationAI": 553.2565393518519,
+      "averageStakeDurationGaming": 551.7968518518519,
+      "unixTimestamp": 1755648000000
+    },
+    {
+      "id": "68a7b5e085cccb0bfec1e7b5",
+      "day": "2025-08-21T00:00:00.000Z",
+      "averageStakeDurationAI": 551.1589976851852,
+      "averageStakeDurationGaming": 843.7469880698006,
+      "unixTimestamp": 1755734400000
+    },
+    {
+      "id": "68a9071c9aedfda1cdb7e487",
+      "day": "2025-08-22T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 644.0804629629629,
+      "unixTimestamp": 1755820800000
+    },
+    {
+      "id": "68a9071c85cccb0bfec1e8c8",
+      "day": "2025-08-22T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 644.0804629629629,
+      "unixTimestamp": 1755820800000
+    },
+    {
+      "id": "68aa58989aedfda1cdb7e65a",
+      "day": "2025-08-23T00:00:00.000Z",
+      "averageStakeDurationAI": 1087.662476851852,
+      "averageStakeDurationGaming": 719.3199560185184,
+      "unixTimestamp": 1755907200000
+    },
+    {
+      "id": "68aa589885cccb0bfec1e9e5",
+      "day": "2025-08-23T00:00:00.000Z",
+      "averageStakeDurationAI": 1087.662476851852,
+      "averageStakeDurationGaming": 719.3199560185184,
+      "unixTimestamp": 1755907200000
+    },
+    {
+      "id": "68abaa379aedfda1cdb7e83a",
+      "day": "2025-08-24T00:00:00.000Z",
+      "averageStakeDurationAI": 367.7682060185185,
+      "averageStakeDurationGaming": 895.9535763888889,
+      "unixTimestamp": 1755993600000
+    },
+    {
+      "id": "68abaa3785cccb0bfec1eb32",
+      "day": "2025-08-24T00:00:00.000Z",
+      "averageStakeDurationAI": 367.7682060185185,
+      "averageStakeDurationGaming": 895.9535763888889,
+      "unixTimestamp": 1755993600000
+    },
+    {
+      "id": "68acfb9d9aedfda1cdb7ea0b",
+      "day": "2025-08-25T00:00:00.000Z",
+      "averageStakeDurationAI": 555.5329282407407,
+      "averageStakeDurationGaming": 693.139224537037,
+      "unixTimestamp": 1756080000000
+    },
+    {
+      "id": "68acfb9e85cccb0bfec1ec7f",
+      "day": "2025-08-25T00:00:00.000Z",
+      "averageStakeDurationAI": 555.5329282407407,
+      "averageStakeDurationGaming": 693.139224537037,
+      "unixTimestamp": 1756080000000
+    },
+    {
+      "id": "68ae4cf385cccb0bfec1ed97",
+      "day": "2025-08-26T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 1055.113275462963,
+      "unixTimestamp": 1756166400000
+    },
+    {
+      "id": "68ae4cf39aedfda1cdb7ebdc",
+      "day": "2025-08-26T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 1055.113275462963,
+      "unixTimestamp": 1756166400000
+    },
+    {
+      "id": "68af9ebb85cccb0bfec1eed3",
+      "day": "2025-08-27T00:00:00.000Z",
+      "averageStakeDurationAI": 18.09341435185185,
+      "averageStakeDurationGaming": 866.8528935185186,
+      "unixTimestamp": 1756252800000
+    },
+    {
+      "id": "68af9ebb9aedfda1cdb7edad",
+      "day": "2025-08-27T00:00:00.000Z",
+      "averageStakeDurationAI": 18.09341435185185,
+      "averageStakeDurationGaming": 866.8528935185186,
+      "unixTimestamp": 1756252800000
+    },
+    {
+      "id": "68b0f0599aedfda1cdb7eff9",
+      "day": "2025-08-28T00:00:00.000Z",
+      "averageStakeDurationAI": 675.2014599867725,
+      "averageStakeDurationGaming": 883.7124594907407,
+      "unixTimestamp": 1756339200000
+    },
+    {
+      "id": "68b0f05985cccb0bfec1f0c9",
+      "day": "2025-08-28T00:00:00.000Z",
+      "averageStakeDurationAI": 675.2014599867725,
+      "averageStakeDurationGaming": 883.7124594907407,
+      "unixTimestamp": 1756339200000
+    },
+    {
+      "id": "68b2415b9aedfda1cdb7f1ca",
+      "day": "2025-08-29T00:00:00.000Z",
+      "averageStakeDurationAI": 1090.835613425926,
+      "averageStakeDurationGaming": 608.788886574074,
+      "unixTimestamp": 1756425600000
+    },
+    {
+      "id": "68b2415b85cccb0bfec1f24d",
+      "day": "2025-08-29T00:00:00.000Z",
+      "averageStakeDurationAI": 1090.835613425926,
+      "averageStakeDurationGaming": 608.788886574074,
+      "unixTimestamp": 1756425600000
+    },
+    {
+      "id": "68b3930e9aedfda1cdb7f39d",
+      "day": "2025-08-30T00:00:00.000Z",
+      "averageStakeDurationAI": 641.2853240740742,
+      "averageStakeDurationGaming": 361.4953356481481,
+      "unixTimestamp": 1756512000000
+    },
+    {
+      "id": "68b3930e85cccb0bfec1f394",
+      "day": "2025-08-30T00:00:00.000Z",
+      "averageStakeDurationAI": 641.2853240740742,
+      "averageStakeDurationGaming": 361.4953356481481,
+      "unixTimestamp": 1756512000000
+    },
+    {
+      "id": "68b4e59f85cccb0bfec1f4d3",
+      "day": "2025-08-31T00:00:00.000Z",
+      "averageStakeDurationAI": 188.9038310185185,
+      "averageStakeDurationGaming": 666.3727298280425,
+      "unixTimestamp": 1756598400000
+    },
+    {
+      "id": "68b4e5a09aedfda1cdb7f589",
+      "day": "2025-08-31T00:00:00.000Z",
+      "averageStakeDurationAI": 188.9038310185185,
+      "averageStakeDurationGaming": 666.3727298280425,
+      "unixTimestamp": 1756598400000
+    },
+    {
+      "id": "68b636819aedfda1cdb7f759",
+      "day": "2025-09-01T00:00:00.000Z",
+      "averageStakeDurationAI": 1038.799039351852,
+      "averageStakeDurationGaming": 741.019074074074,
+      "unixTimestamp": 1756684800000
+    },
+    {
+      "id": "68b6368285cccb0bfec1f5d0",
+      "day": "2025-09-01T00:00:00.000Z",
+      "averageStakeDurationAI": 1038.799039351852,
+      "averageStakeDurationGaming": 741.019074074074,
+      "unixTimestamp": 1756684800000
+    },
+    {
+      "id": "68b787659aedfda1cdb7f92c",
+      "day": "2025-09-02T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 1037.481053240741,
+      "unixTimestamp": 1756771200000
+    },
+    {
+      "id": "68b7876585cccb0bfec1f6cc",
+      "day": "2025-09-02T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 1037.481053240741,
+      "unixTimestamp": 1756771200000
+    },
+    {
+      "id": "68b8d8dd85cccb0bfec1f7ac",
+      "day": "2025-09-03T00:00:00.000Z",
+      "averageStakeDurationAI": 556.8926504629629,
+      "averageStakeDurationGaming": 905.4092972883598,
+      "unixTimestamp": 1756857600000
+    },
+    {
+      "id": "68b8d8dd9aedfda1cdb7fafe",
+      "day": "2025-09-03T00:00:00.000Z",
+      "averageStakeDurationAI": 556.8926504629629,
+      "averageStakeDurationGaming": 905.4092972883598,
+      "unixTimestamp": 1756857600000
+    },
+    {
+      "id": "68ba2a6c9aedfda1cdb7fd54",
+      "day": "2025-09-04T00:00:00.000Z",
+      "averageStakeDurationAI": 34.51802083333333,
+      "averageStakeDurationGaming": 940.4674344135803,
+      "unixTimestamp": 1756944000000
+    },
+    {
+      "id": "68ba2a6c85cccb0bfec1f91c",
+      "day": "2025-09-04T00:00:00.000Z",
+      "averageStakeDurationAI": 34.51802083333333,
+      "averageStakeDurationGaming": 940.4674344135803,
+      "unixTimestamp": 1756944000000
+    },
+    {
+      "id": "68bb7be49aedfda1cdb7ff27",
+      "day": "2025-09-05T00:00:00.000Z",
+      "averageStakeDurationAI": 1083.861331018519,
+      "averageStakeDurationGaming": 817.3876504629629,
+      "unixTimestamp": 1757030400000
+    },
+    {
+      "id": "68bb7be485cccb0bfec1fa69",
+      "day": "2025-09-05T00:00:00.000Z",
+      "averageStakeDurationAI": 1083.861331018519,
+      "averageStakeDurationGaming": 817.3876504629629,
+      "unixTimestamp": 1757030400000
+    },
+    {
+      "id": "68bccd669aedfda1cdb800f8",
+      "day": "2025-09-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1033.318344907407,
+      "averageStakeDurationGaming": 865.5319361772487,
+      "unixTimestamp": 1757116800000
+    },
+    {
+      "id": "68bccd6685cccb0bfec1fb50",
+      "day": "2025-09-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1033.318344907407,
+      "averageStakeDurationGaming": 865.5319361772487,
+      "unixTimestamp": 1757116800000
+    },
+    {
+      "id": "68be1f5c9aedfda1cdb802d8",
+      "day": "2025-09-07T00:00:00.000Z",
+      "averageStakeDurationAI": 129.3324652777778,
+      "averageStakeDurationGaming": 789.122337962963,
+      "unixTimestamp": 1757203200000
+    },
+    {
+      "id": "68be1f5c85cccb0bfec1fc79",
+      "day": "2025-09-07T00:00:00.000Z",
+      "averageStakeDurationAI": 129.3324652777778,
+      "averageStakeDurationGaming": 789.122337962963,
+      "unixTimestamp": 1757203200000
+    },
+    {
+      "id": "68bf70619aedfda1cdb804a9",
+      "day": "2025-09-08T00:00:00.000Z",
+      "averageStakeDurationAI": 231.4216583994709,
+      "averageStakeDurationGaming": 831.8792476851853,
+      "unixTimestamp": 1757289600000
+    },
+    {
+      "id": "68bf706285cccb0bfec1fdfe",
+      "day": "2025-09-08T00:00:00.000Z",
+      "averageStakeDurationAI": 231.4216583994709,
+      "averageStakeDurationGaming": 831.8792476851853,
+      "unixTimestamp": 1757289600000
+    },
+    {
+      "id": "68c0c1fc9aedfda1cdb8067b",
+      "day": "2025-09-09T00:00:00.000Z",
+      "averageStakeDurationAI": 515.9055671296296,
+      "averageStakeDurationGaming": 601.8550462962963,
+      "unixTimestamp": 1757376000000
+    },
+    {
+      "id": "68c0c1fc85cccb0bfec1ff66",
+      "day": "2025-09-09T00:00:00.000Z",
+      "averageStakeDurationAI": 515.9055671296296,
+      "averageStakeDurationGaming": 601.8550462962963,
+      "unixTimestamp": 1757376000000
+    },
+    {
+      "id": "68c2136185cccb0bfec20090",
+      "day": "2025-09-10T00:00:00.000Z",
+      "averageStakeDurationAI": 1036.456261574074,
+      "averageStakeDurationGaming": 969.9100462962964,
+      "unixTimestamp": 1757462400000
+    },
+    {
+      "id": "68c213619aedfda1cdb8084c",
+      "day": "2025-09-10T00:00:00.000Z",
+      "averageStakeDurationAI": 1036.456261574074,
+      "averageStakeDurationGaming": 969.9100462962964,
+      "unixTimestamp": 1757462400000
+    },
+    {
+      "id": "68c364dc9aedfda1cdb80abf",
+      "day": "2025-09-11T00:00:00.000Z",
+      "averageStakeDurationAI": 248.4569560185185,
+      "averageStakeDurationGaming": 932.1260300925925,
+      "unixTimestamp": 1757548800000
+    },
+    {
+      "id": "68c364dd85cccb0bfec202cb",
+      "day": "2025-09-11T00:00:00.000Z",
+      "averageStakeDurationAI": 248.4569560185185,
+      "averageStakeDurationGaming": 932.1260300925925,
+      "unixTimestamp": 1757548800000
+    },
+    {
+      "id": "68c4b68985cccb0bfec2053d",
+      "day": "2025-09-12T00:00:00.000Z",
+      "averageStakeDurationAI": 316.1075436253562,
+      "averageStakeDurationGaming": 691.1716705246913,
+      "unixTimestamp": 1757635200000
+    },
+    {
+      "id": "68c4b6899aedfda1cdb80c91",
+      "day": "2025-09-12T00:00:00.000Z",
+      "averageStakeDurationAI": 316.1075436253562,
+      "averageStakeDurationGaming": 691.1716705246913,
+      "unixTimestamp": 1757635200000
+    },
+    {
+      "id": "68c607fa85cccb0bfec206d9",
+      "day": "2025-09-13T00:00:00.000Z",
+      "averageStakeDurationAI": 485.1885532407408,
+      "averageStakeDurationGaming": 760.5183333333333,
+      "unixTimestamp": 1757721600000
+    },
+    {
+      "id": "68c607fa9aedfda1cdb80e63",
+      "day": "2025-09-13T00:00:00.000Z",
+      "averageStakeDurationAI": 485.1885532407408,
+      "averageStakeDurationGaming": 760.5183333333333,
+      "unixTimestamp": 1757721600000
+    },
+    {
+      "id": "68c759659aedfda1cdb81044",
+      "day": "2025-09-14T00:00:00.000Z",
+      "averageStakeDurationAI": 604.5055902777777,
+      "averageStakeDurationGaming": 712.1687924382716,
+      "unixTimestamp": 1757808000000
+    },
+    {
+      "id": "68c7596585cccb0bfec208b4",
+      "day": "2025-09-14T00:00:00.000Z",
+      "averageStakeDurationAI": 604.5055902777777,
+      "averageStakeDurationGaming": 712.1687924382716,
+      "unixTimestamp": 1757808000000
+    },
+    {
+      "id": "68c8ab1185cccb0bfec20a72",
+      "day": "2025-09-15T00:00:00.000Z",
+      "averageStakeDurationAI": 488.7918171296296,
+      "averageStakeDurationGaming": 799.5649917328043,
+      "unixTimestamp": 1757894400000
+    },
+    {
+      "id": "68c9fc619aedfda1cdb813e8",
+      "day": "2025-09-16T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 898.5164401455025,
+      "unixTimestamp": 1757980800000
+    },
+    {
+      "id": "68c9fc6285cccb0bfec20bf5",
+      "day": "2025-09-16T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 898.5164401455025,
+      "unixTimestamp": 1757980800000
+    },
+    {
+      "id": "68cb4e3a85cccb0bfec20d57",
+      "day": "2025-09-17T00:00:00.000Z",
+      "averageStakeDurationAI": 525.4775115740741,
+      "averageStakeDurationGaming": 791.4622106481482,
+      "unixTimestamp": 1758067200000
+    },
+    {
+      "id": "68cc9f5c9aedfda1cdb81873",
+      "day": "2025-09-18T00:00:00.000Z",
+      "averageStakeDurationAI": 755.5837268518519,
+      "averageStakeDurationGaming": 693.8418171296295,
+      "unixTimestamp": 1758153600000
+    },
+    {
+      "id": "68cc9f5d0a6877d7cf8d5771",
+      "day": "2025-09-18T00:00:00.000Z",
+      "averageStakeDurationAI": 755.5837268518519,
+      "averageStakeDurationGaming": 693.8418171296295,
+      "unixTimestamp": 1758153600000
+    },
+    {
+      "id": "68cdf0dd0a6877d7cf8d5cd4",
+      "day": "2025-09-19T00:00:00.000Z",
+      "averageStakeDurationAI": 524.1659490740741,
+      "averageStakeDurationGaming": 647.7173131613756,
+      "unixTimestamp": 1758240000000
+    },
+    {
+      "id": "68cdf0dd9aedfda1cdb81a44",
+      "day": "2025-09-19T00:00:00.000Z",
+      "averageStakeDurationAI": 524.1659490740741,
+      "averageStakeDurationGaming": 647.7173131613756,
+      "unixTimestamp": 1758240000000
+    },
+    {
+      "id": "68cf425e9aedfda1cdb81c17",
+      "day": "2025-09-20T00:00:00.000Z",
+      "averageStakeDurationAI": 789.4324322089946,
+      "averageStakeDurationGaming": 864.8671201599328,
+      "unixTimestamp": 1758326400000
+    },
+    {
+      "id": "68cf425e0a6877d7cf8d5ebd",
+      "day": "2025-09-20T00:00:00.000Z",
+      "averageStakeDurationAI": 789.4324322089946,
+      "averageStakeDurationGaming": 864.8671201599328,
+      "unixTimestamp": 1758326400000
+    },
+    {
+      "id": "68d094169aedfda1cdb81e56",
+      "day": "2025-09-21T00:00:00.000Z",
+      "averageStakeDurationAI": 10.8772337962963,
+      "averageStakeDurationGaming": 581.4744957010582,
+      "unixTimestamp": 1758412800000
+    },
+    {
+      "id": "68d094160a6877d7cf8d5ffd",
+      "day": "2025-09-21T00:00:00.000Z",
+      "averageStakeDurationAI": 10.8772337962963,
+      "averageStakeDurationGaming": 581.4744957010582,
+      "unixTimestamp": 1758412800000
+    },
+    {
+      "id": "68d1e568ca932d406f55dd91",
+      "day": "2025-09-22T00:00:00.000Z",
+      "averageStakeDurationAI": 486.8923449074074,
+      "averageStakeDurationGaming": 1024.564317129629,
+      "unixTimestamp": 1758499200000
+    },
+    {
+      "id": "68d1e5689aedfda1cdb82029",
+      "day": "2025-09-22T00:00:00.000Z",
+      "averageStakeDurationAI": 486.8923449074074,
+      "averageStakeDurationGaming": 1024.564317129629,
+      "unixTimestamp": 1758499200000
+    },
+    {
+      "id": "68d336deca932d406f55dedd",
+      "day": "2025-09-23T00:00:00.000Z",
+      "averageStakeDurationAI": 52.02612268518519,
+      "averageStakeDurationGaming": 756.2702430555556,
+      "unixTimestamp": 1758585600000
+    },
+    {
+      "id": "68d336de9aedfda1cdb821fa",
+      "day": "2025-09-23T00:00:00.000Z",
+      "averageStakeDurationAI": 52.02612268518519,
+      "averageStakeDurationGaming": 756.2702430555556,
+      "unixTimestamp": 1758585600000
+    },
+    {
+      "id": "68d488829aedfda1cdb823cd",
+      "day": "2025-09-24T00:00:00.000Z",
+      "averageStakeDurationAI": 21.32866898148148,
+      "averageStakeDurationGaming": 885.0375671296297,
+      "unixTimestamp": 1758672000000
+    },
+    {
+      "id": "68d48882d49550e3689ba15d",
+      "day": "2025-09-24T00:00:00.000Z",
+      "averageStakeDurationAI": 21.32866898148148,
+      "averageStakeDurationGaming": 885.0375671296297,
+      "unixTimestamp": 1758672000000
+    },
+    {
+      "id": "68d5d9ddd49550e3689ba385",
+      "day": "2025-09-25T00:00:00.000Z",
+      "averageStakeDurationAI": 270.8528240740741,
+      "averageStakeDurationGaming": 899.1496469907407,
+      "unixTimestamp": 1758758400000
+    },
+    {
+      "id": "68d5d9dd9aedfda1cdb8264e",
+      "day": "2025-09-25T00:00:00.000Z",
+      "averageStakeDurationAI": 270.8528240740741,
+      "averageStakeDurationGaming": 899.1496469907407,
+      "unixTimestamp": 1758758400000
+    },
+    {
+      "id": "68d72b5c9aedfda1cdb8281f",
+      "day": "2025-09-26T00:00:00.000Z",
+      "averageStakeDurationAI": 877.7742893518518,
+      "averageStakeDurationGaming": 682.859994212963,
+      "unixTimestamp": 1758844800000
+    },
+    {
+      "id": "68d72b5cd49550e3689ba4af",
+      "day": "2025-09-26T00:00:00.000Z",
+      "averageStakeDurationAI": 877.7742893518518,
+      "averageStakeDurationGaming": 682.859994212963,
+      "unixTimestamp": 1758844800000
+    },
+    {
+      "id": "68d87cfb9aedfda1cdb829f0",
+      "day": "2025-09-27T00:00:00.000Z",
+      "averageStakeDurationAI": 413.4356226851852,
+      "averageStakeDurationGaming": 875.6714798280425,
+      "unixTimestamp": 1758931200000
+    },
+    {
+      "id": "68d87cfbd49550e3689ba5bb",
+      "day": "2025-09-27T00:00:00.000Z",
+      "averageStakeDurationAI": 413.4356226851852,
+      "averageStakeDurationGaming": 875.6714798280425,
+      "unixTimestamp": 1758931200000
+    },
+    {
+      "id": "68d9cefb9aedfda1cdb82bd0",
+      "day": "2025-09-28T00:00:00.000Z",
+      "averageStakeDurationAI": 710.2064467592594,
+      "averageStakeDurationGaming": 662.4254456018518,
+      "unixTimestamp": 1759017600000
+    },
+    {
+      "id": "68d9cefbd49550e3689ba714",
+      "day": "2025-09-28T00:00:00.000Z",
+      "averageStakeDurationAI": 710.2064467592594,
+      "averageStakeDurationGaming": 662.4254456018518,
+      "unixTimestamp": 1759017600000
+    },
+    {
+      "id": "68db1ff19aedfda1cdb82d42",
+      "day": "2025-09-29T00:00:00.000Z",
+      "averageStakeDurationAI": 1108.812650462963,
+      "averageStakeDurationGaming": 755.848900462963,
+      "unixTimestamp": 1759104000000
+    },
+    {
+      "id": "68db1ff1d49550e3689ba880",
+      "day": "2025-09-29T00:00:00.000Z",
+      "averageStakeDurationAI": 1108.812650462963,
+      "averageStakeDurationGaming": 755.848900462963,
+      "unixTimestamp": 1759104000000
+    },
+    {
+      "id": "68dc71899aedfda1cdb82f1f",
+      "day": "2025-09-30T00:00:00.000Z",
+      "averageStakeDurationAI": 316.6398032407408,
+      "averageStakeDurationGaming": 449.4107060185185,
+      "unixTimestamp": 1759190400000
+    },
+    {
+      "id": "68dc7189d49550e3689ba99f",
+      "day": "2025-09-30T00:00:00.000Z",
+      "averageStakeDurationAI": 316.6398032407408,
+      "averageStakeDurationGaming": 449.4107060185185,
+      "unixTimestamp": 1759190400000
+    },
+    {
+      "id": "68ddc2ee9aedfda1cdb830f2",
+      "day": "2025-10-01T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 734.6045428240741,
+      "unixTimestamp": 1759276800000
+    },
+    {
+      "id": "68ddc2eed49550e3689baaa7",
+      "day": "2025-10-01T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 734.6045428240741,
+      "unixTimestamp": 1759276800000
+    },
+    {
+      "id": "68df1466d49550e3689bac43",
+      "day": "2025-10-02T00:00:00.000Z",
+      "averageStakeDurationAI": 143.0893865740741,
+      "averageStakeDurationGaming": 770.0590625,
+      "unixTimestamp": 1759363200000
+    },
+    {
+      "id": "68df14669aedfda1cdb83caf",
+      "day": "2025-10-02T00:00:00.000Z",
+      "averageStakeDurationAI": 143.0893865740741,
+      "averageStakeDurationGaming": 770.0590625,
+      "unixTimestamp": 1759363200000
+    },
+    {
+      "id": "68e065e29aedfda1cdb83e7f",
+      "day": "2025-10-03T00:00:00.000Z",
+      "averageStakeDurationAI": 808.5236458333334,
+      "averageStakeDurationGaming": 698.5477276234568,
+      "unixTimestamp": 1759449600000
+    },
+    {
+      "id": "68e065e3d49550e3689badce",
+      "day": "2025-10-03T00:00:00.000Z",
+      "averageStakeDurationAI": 808.5236458333334,
+      "averageStakeDurationGaming": 698.5477276234568,
+      "unixTimestamp": 1759449600000
+    },
+    {
+      "id": "68e1b775d49550e3689baf32",
+      "day": "2025-10-04T00:00:00.000Z",
+      "averageStakeDurationAI": 802.4861574074074,
+      "averageStakeDurationGaming": 804.7300115740741,
+      "unixTimestamp": 1759536000000
+    },
+    {
+      "id": "68e308fb9aedfda1cdb84230",
+      "day": "2025-10-05T00:00:00.000Z",
+      "averageStakeDurationAI": 263.5619791666666,
+      "averageStakeDurationGaming": 543.5381861772487,
+      "unixTimestamp": 1759622400000
+    },
+    {
+      "id": "68e308fbd49550e3689bb062",
+      "day": "2025-10-05T00:00:00.000Z",
+      "averageStakeDurationAI": 263.5619791666666,
+      "averageStakeDurationGaming": 543.5381861772487,
+      "unixTimestamp": 1759622400000
+    },
+    {
+      "id": "68e45a65d49550e3689bb1ba",
+      "day": "2025-10-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1003.449733796296,
+      "averageStakeDurationGaming": 568.4324718915344,
+      "unixTimestamp": 1759708800000
+    },
+    {
+      "id": "68e45a659aedfda1cdb84401",
+      "day": "2025-10-06T00:00:00.000Z",
+      "averageStakeDurationAI": 1003.449733796296,
+      "averageStakeDurationGaming": 568.4324718915344,
+      "unixTimestamp": 1759708800000
+    },
+    {
+      "id": "68e5ac929aedfda1cdb845d2",
+      "day": "2025-10-07T00:00:00.000Z",
+      "averageStakeDurationAI": 1051.939872685185,
+      "averageStakeDurationGaming": 611.1301350308643,
+      "unixTimestamp": 1759795200000
+    },
+    {
+      "id": "68e5ac92d49550e3689bb315",
+      "day": "2025-10-07T00:00:00.000Z",
+      "averageStakeDurationAI": 1051.939872685185,
+      "averageStakeDurationGaming": 611.1301350308643,
+      "unixTimestamp": 1759795200000
+    },
+    {
+      "id": "68e6fd5ed49550e3689bb40c",
+      "day": "2025-10-08T00:00:00.000Z",
+      "averageStakeDurationAI": 1001.940011574074,
+      "averageStakeDurationGaming": 869.5502496693122,
+      "unixTimestamp": 1759881600000
+    },
+    {
+      "id": "68e6fd5e9aedfda1cdb847a3",
+      "day": "2025-10-08T00:00:00.000Z",
+      "averageStakeDurationAI": 1001.940011574074,
+      "averageStakeDurationGaming": 869.5502496693122,
+      "unixTimestamp": 1759881600000
+    },
+    {
+      "id": "68e84f07d49550e3689bb59d",
+      "day": "2025-10-09T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 704.2182060185186,
+      "unixTimestamp": 1759968000000
+    },
+    {
+      "id": "68e84f079aedfda1cdb8535f",
+      "day": "2025-10-09T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 704.2182060185186,
+      "unixTimestamp": 1759968000000
+    },
+    {
+      "id": "68e9a0623d443ca8938d75d8",
+      "day": "2025-10-10T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 622.9064837962962,
+      "unixTimestamp": 1760054400000
+    },
+    {
+      "id": "68e9a062c57c10797ba3817f",
+      "day": "2025-10-10T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 622.9064837962962,
+      "unixTimestamp": 1760054400000
+    },
+    {
+      "id": "68eaf1fdc57c10797ba38350",
+      "day": "2025-10-11T00:00:00.000Z",
+      "averageStakeDurationAI": 32.28251157407407,
+      "averageStakeDurationGaming": 571.4605869708995,
+      "unixTimestamp": 1760140800000
+    },
+    {
+      "id": "68eaf1fe3d443ca8938d76ac",
+      "day": "2025-10-11T00:00:00.000Z",
+      "averageStakeDurationAI": 32.28251157407407,
+      "averageStakeDurationGaming": 571.4605869708995,
+      "unixTimestamp": 1760140800000
+    },
+    {
+      "id": "68ec43663d443ca8938d7796",
+      "day": "2025-10-12T00:00:00.000Z",
+      "averageStakeDurationAI": 87.51584490740741,
+      "averageStakeDurationGaming": 302.5249768518519,
+      "unixTimestamp": 1760227200000
+    },
+    {
+      "id": "68ec4366c57c10797ba38530",
+      "day": "2025-10-12T00:00:00.000Z",
+      "averageStakeDurationAI": 87.51584490740741,
+      "averageStakeDurationGaming": 302.5249768518519,
+      "unixTimestamp": 1760227200000
+    },
+    {
+      "id": "68ed94ee3842383d77197e2c",
+      "day": "2025-10-13T00:00:00.000Z",
+      "averageStakeDurationAI": 777.5441435185185,
+      "averageStakeDurationGaming": 718.1144733796297,
+      "unixTimestamp": 1760313600000
+    },
+    {
+      "id": "68ed94eec57c10797ba38700",
+      "day": "2025-10-13T00:00:00.000Z",
+      "averageStakeDurationAI": 777.5441435185185,
+      "averageStakeDurationGaming": 718.1144733796297,
+      "unixTimestamp": 1760313600000
+    },
+    {
+      "id": "68eee65b3842383d77197f10",
+      "day": "2025-10-14T00:00:00.000Z",
+      "averageStakeDurationAI": 885.730798611111,
+      "averageStakeDurationGaming": 720.1571875,
+      "unixTimestamp": 1760400000000
+    },
+    {
+      "id": "68eee65bc57c10797ba388d1",
+      "day": "2025-10-14T00:00:00.000Z",
+      "averageStakeDurationAI": 885.730798611111,
+      "averageStakeDurationGaming": 720.1571875,
+      "unixTimestamp": 1760400000000
+    },
+    {
+      "id": "68f037dd3842383d7719800c",
+      "day": "2025-10-15T00:00:00.000Z",
+      "averageStakeDurationAI": 423.2674004629629,
+      "averageStakeDurationGaming": 675.2596226851851,
+      "unixTimestamp": 1760486400000
+    },
+    {
+      "id": "68f037ddc57c10797ba38aa3",
+      "day": "2025-10-15T00:00:00.000Z",
+      "averageStakeDurationAI": 423.2674004629629,
+      "averageStakeDurationGaming": 675.2596226851851,
+      "unixTimestamp": 1760486400000
+    },
+    {
+      "id": "68f18973c57c10797ba39637",
+      "day": "2025-10-16T00:00:00.000Z",
+      "averageStakeDurationAI": 264.0060115740741,
+      "averageStakeDurationGaming": 900.3689996693122,
+      "unixTimestamp": 1760572800000
+    },
+    {
+      "id": "68f2dae43842383d7719821a",
+      "day": "2025-10-17T00:00:00.000Z",
+      "averageStakeDurationAI": 1008.908900462963,
+      "averageStakeDurationGaming": 900.7206782407408,
+      "unixTimestamp": 1760659200000
+    },
+    {
+      "id": "68f2dae4c57c10797ba3980a",
+      "day": "2025-10-17T00:00:00.000Z",
+      "averageStakeDurationAI": 1008.908900462963,
+      "averageStakeDurationGaming": 900.7206782407408,
+      "unixTimestamp": 1760659200000
+    },
+    {
+      "id": "68f42c5c3842383d771982eb",
+      "day": "2025-10-18T00:00:00.000Z",
+      "averageStakeDurationAI": 674.6662442129629,
+      "averageStakeDurationGaming": 937.5095671296297,
+      "unixTimestamp": 1760745600000
+    },
+    {
+      "id": "68f42c5dc57c10797ba399db",
+      "day": "2025-10-18T00:00:00.000Z",
+      "averageStakeDurationAI": 674.6662442129629,
+      "averageStakeDurationGaming": 937.5095671296297,
+      "unixTimestamp": 1760745600000
+    },
+    {
+      "id": "68f57de4c57c10797ba39bbc",
+      "day": "2025-10-19T00:00:00.000Z",
+      "averageStakeDurationAI": 10.71306712962963,
+      "averageStakeDurationGaming": 1053.809039351852,
+      "unixTimestamp": 1760832000000
+    },
+    {
+      "id": "68f57de43842383d771983bc",
+      "day": "2025-10-19T00:00:00.000Z",
+      "averageStakeDurationAI": 10.71306712962963,
+      "averageStakeDurationGaming": 1053.809039351852,
+      "unixTimestamp": 1760832000000
+    },
+    {
+      "id": "68f6cf5e3842383d7719849b",
+      "day": "2025-10-20T00:00:00.000Z",
+      "averageStakeDurationAI": 677.5918171296296,
+      "averageStakeDurationGaming": 989.8805671296296,
+      "unixTimestamp": 1760918400000
+    },
+    {
+      "id": "68f6cf5ec57c10797ba39d8a",
+      "day": "2025-10-20T00:00:00.000Z",
+      "averageStakeDurationAI": 677.5918171296296,
+      "averageStakeDurationGaming": 989.8805671296296,
+      "unixTimestamp": 1760918400000
+    },
+    {
+      "id": "68f821443842383d77198580",
+      "day": "2025-10-21T00:00:00.000Z",
+      "averageStakeDurationAI": 365.4111226851852,
+      "averageStakeDurationGaming": 470.662025462963,
+      "unixTimestamp": 1761004800000
+    },
+    {
+      "id": "68f82144c57c10797ba39f5d",
+      "day": "2025-10-21T00:00:00.000Z",
+      "averageStakeDurationAI": 365.4111226851852,
+      "averageStakeDurationGaming": 470.662025462963,
+      "unixTimestamp": 1761004800000
+    },
+    {
+      "id": "68f9725d3842383d7719866a",
+      "day": "2025-10-22T00:00:00.000Z",
+      "averageStakeDurationAI": 521.8270949074074,
+      "averageStakeDurationGaming": 437.2281504629629,
+      "unixTimestamp": 1761091200000
+    },
+    {
+      "id": "68f9725dc57c10797ba3a12e",
+      "day": "2025-10-22T00:00:00.000Z",
+      "averageStakeDurationAI": 521.8270949074074,
+      "averageStakeDurationGaming": 437.2281504629629,
+      "unixTimestamp": 1761091200000
+    },
+    {
+      "id": "68fac40a3842383d77198795",
+      "day": "2025-10-23T00:00:00.000Z",
+      "averageStakeDurationAI": 597.0024004629629,
+      "averageStakeDurationGaming": 799.1739313271605,
+      "unixTimestamp": 1761177600000
+    },
+    {
+      "id": "68fac40bc57c10797ba3acb8",
+      "day": "2025-10-23T00:00:00.000Z",
+      "averageStakeDurationAI": 597.0024004629629,
+      "averageStakeDurationGaming": 799.1739313271605,
+      "unixTimestamp": 1761177600000
+    },
+    {
+      "id": "68fc155ec57c10797ba3ae8a",
+      "day": "2025-10-24T00:00:00.000Z",
+      "averageStakeDurationAI": 757.8877893518518,
+      "averageStakeDurationGaming": 675.0158912037037,
+      "unixTimestamp": 1761264000000
+    },
+    {
+      "id": "68fc155e3842383d77198877",
+      "day": "2025-10-24T00:00:00.000Z",
+      "averageStakeDurationAI": 757.8877893518518,
+      "averageStakeDurationGaming": 675.0158912037037,
+      "unixTimestamp": 1761264000000
+    },
+    {
+      "id": "68fd66dc3842383d77198933",
+      "day": "2025-10-25T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 489.8747183641975,
+      "unixTimestamp": 1761350400000
+    },
+    {
+      "id": "68fd66ddc57c10797ba3b05c",
+      "day": "2025-10-25T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 489.8747183641975,
+      "unixTimestamp": 1761350400000
+    },
+    {
+      "id": "68feb8c6c57c10797ba3b23c",
+      "day": "2025-10-26T00:00:00.000Z",
+      "averageStakeDurationAI": 367.9382060185185,
+      "averageStakeDurationGaming": 714.6350393518518,
+      "unixTimestamp": 1761436800000
+    },
+    {
+      "id": "68feb8c63842383d77198a11",
+      "day": "2025-10-26T00:00:00.000Z",
+      "averageStakeDurationAI": 367.9382060185185,
+      "averageStakeDurationGaming": 714.6350393518518,
+      "unixTimestamp": 1761436800000
+    },
+    {
+      "id": "690009dcc57c10797ba3b40f",
+      "day": "2025-10-27T00:00:00.000Z",
+      "averageStakeDurationAI": 366.3020949074074,
+      "averageStakeDurationGaming": 800.5451504629629,
+      "unixTimestamp": 1761523200000
+    },
+    {
+      "id": "690009dc3842383d77198ada",
+      "day": "2025-10-27T00:00:00.000Z",
+      "averageStakeDurationAI": 366.3020949074074,
+      "averageStakeDurationGaming": 800.5451504629629,
+      "unixTimestamp": 1761523200000
+    },
+    {
+      "id": "69015b5bc57c10797ba3b5e0",
+      "day": "2025-10-28T00:00:00.000Z",
+      "averageStakeDurationAI": 687.5216782407407,
+      "averageStakeDurationGaming": 974.7309143518519,
+      "unixTimestamp": 1761609600000
+    },
+    {
+      "id": "69015b5b3842383d77198bb2",
+      "day": "2025-10-28T00:00:00.000Z",
+      "averageStakeDurationAI": 687.5216782407407,
+      "averageStakeDurationGaming": 974.7309143518519,
+      "unixTimestamp": 1761609600000
+    },
+    {
+      "id": "6902aceec57c10797ba3b7b3",
+      "day": "2025-10-29T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 824.8774074074074,
+      "unixTimestamp": 1761696000000
+    },
+    {
+      "id": "6902acee3842383d77199045",
+      "day": "2025-10-29T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 824.8774074074074,
+      "unixTimestamp": 1761696000000
+    },
+    {
+      "id": "6903fe8b3842383d771993c0",
+      "day": "2025-10-30T00:00:00.000Z",
+      "averageStakeDurationAI": 181.7234837962963,
+      "averageStakeDurationGaming": 992.3198171296295,
+      "unixTimestamp": 1761782400000
+    },
+    {
+      "id": "6903fe8bc57c10797ba3c341",
+      "day": "2025-10-30T00:00:00.000Z",
+      "averageStakeDurationAI": 181.7234837962963,
+      "averageStakeDurationGaming": 992.3198171296295,
+      "unixTimestamp": 1761782400000
+    },
+    {
+      "id": "69054fe8c57c10797ba3c51e",
+      "day": "2025-10-31T00:00:00.000Z",
+      "averageStakeDurationAI": 866.5827430555555,
+      "averageStakeDurationGaming": 1001.901678240741,
+      "unixTimestamp": 1761868800000
+    },
+    {
+      "id": "69054fe83842383d77199607",
+      "day": "2025-10-31T00:00:00.000Z",
+      "averageStakeDurationAI": 866.5827430555555,
+      "averageStakeDurationGaming": 1001.901678240741,
+      "unixTimestamp": 1761868800000
+    },
+    {
+      "id": "6906a15f3842383d7719975c",
+      "day": "2025-11-01T00:00:00.000Z",
+      "averageStakeDurationAI": 683.4289004629629,
+      "averageStakeDurationGaming": 998.310150462963,
+      "unixTimestamp": 1761955200000
+    },
+    {
+      "id": "6907f3333842383d7719987e",
+      "day": "2025-11-02T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 964.0377199074073,
+      "unixTimestamp": 1762041600000
+    },
+    {
+      "id": "6907f333c57c10797ba3c8d2",
+      "day": "2025-11-02T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 964.0377199074073,
+      "unixTimestamp": 1762041600000
+    },
+    {
+      "id": "6909445f3842383d771999a2",
+      "day": "2025-11-03T00:00:00.000Z",
+      "averageStakeDurationAI": 681.365150462963,
+      "averageStakeDurationGaming": 638.1256782407406,
+      "unixTimestamp": 1762128000000
+    },
+    {
+      "id": "6909445fc57c10797ba3caa4",
+      "day": "2025-11-03T00:00:00.000Z",
+      "averageStakeDurationAI": 681.365150462963,
+      "averageStakeDurationGaming": 638.1256782407406,
+      "unixTimestamp": 1762128000000
+    },
+    {
+      "id": "690a95db3842383d77199a97",
+      "day": "2025-11-04T00:00:00.000Z",
+      "averageStakeDurationAI": 974.4546643518519,
+      "averageStakeDurationGaming": 849.4174718915344,
+      "unixTimestamp": 1762214400000
+    },
+    {
+      "id": "690a95dbc57c10797ba3cc76",
+      "day": "2025-11-04T00:00:00.000Z",
+      "averageStakeDurationAI": 974.4546643518519,
+      "averageStakeDurationGaming": 849.4174718915344,
+      "unixTimestamp": 1762214400000
+    },
+    {
+      "id": "690be7603842383d77199f1b",
+      "day": "2025-11-05T00:00:00.000Z",
+      "averageStakeDurationAI": 632.8498726851852,
+      "averageStakeDurationGaming": 994.4541782407407,
+      "unixTimestamp": 1762300800000
+    },
+    {
+      "id": "690be760c57c10797ba3ce46",
+      "day": "2025-11-05T00:00:00.000Z",
+      "averageStakeDurationAI": 632.8498726851852,
+      "averageStakeDurationGaming": 994.4541782407407,
+      "unixTimestamp": 1762300800000
+    },
+    {
+      "id": "690d38dcc57c10797ba3d9be",
+      "day": "2025-11-06T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 823.2766087962964,
+      "unixTimestamp": 1762387200000
+    },
+    {
+      "id": "690d38dd3842383d7719a146",
+      "day": "2025-11-06T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 823.2766087962964,
+      "unixTimestamp": 1762387200000
+    },
+    {
+      "id": "690e8a62c57c10797ba3db8f",
+      "day": "2025-11-07T00:00:00.000Z",
+      "averageStakeDurationAI": 344.7850115740741,
+      "averageStakeDurationGaming": 800.1112615740741,
+      "unixTimestamp": 1762473600000
+    },
+    {
+      "id": "690e8a623842383d7719a270",
+      "day": "2025-11-07T00:00:00.000Z",
+      "averageStakeDurationAI": 344.7850115740741,
+      "averageStakeDurationGaming": 800.1112615740741,
+      "unixTimestamp": 1762473600000
+    },
+    {
+      "id": "690fdbf43842383d7719a39a",
+      "day": "2025-11-08T00:00:00.000Z",
+      "averageStakeDurationAI": 368.5459837962963,
+      "averageStakeDurationGaming": 590.1272569444444,
+      "unixTimestamp": 1762560000000
+    },
+    {
+      "id": "690fdbf4c57c10797ba3dd60",
+      "day": "2025-11-08T00:00:00.000Z",
+      "averageStakeDurationAI": 368.5459837962963,
+      "averageStakeDurationGaming": 590.1272569444444,
+      "unixTimestamp": 1762560000000
+    },
+    {
+      "id": "69112d5b3842383d7719a533",
+      "day": "2025-11-09T00:00:00.000Z",
+      "averageStakeDurationAI": 482.9349421296297,
+      "averageStakeDurationGaming": 791.8578726851852,
+      "unixTimestamp": 1762646400000
+    },
+    {
+      "id": "69112d5bc57c10797ba3df40",
+      "day": "2025-11-09T00:00:00.000Z",
+      "averageStakeDurationAI": 482.9349421296297,
+      "averageStakeDurationGaming": 791.8578726851852,
+      "unixTimestamp": 1762646400000
+    },
+    {
+      "id": "69127ee4c57c10797ba3e110",
+      "day": "2025-11-10T00:00:00.000Z",
+      "averageStakeDurationAI": 968.2127893518518,
+      "averageStakeDurationGaming": 775.7020949074074,
+      "unixTimestamp": 1762732800000
+    },
+    {
+      "id": "6913d05bc57c10797ba3e2e1",
+      "day": "2025-11-11T00:00:00.000Z",
+      "averageStakeDurationAI": 988.7018171296296,
+      "averageStakeDurationGaming": 0,
+      "unixTimestamp": 1762819200000
+    },
+    {
+      "id": "691521e0c57c10797ba3e4b2",
+      "day": "2025-11-12T00:00:00.000Z",
+      "averageStakeDurationAI": 530.8642824074075,
+      "averageStakeDurationGaming": 502.7932407407407,
+      "unixTimestamp": 1762905600000
+    },
+    {
+      "id": "6916735bc57c10797ba3f02f",
+      "day": "2025-11-13T00:00:00.000Z",
+      "averageStakeDurationAI": 83.60633101851852,
+      "averageStakeDurationGaming": 636.6528665123457,
+      "unixTimestamp": 1762992000000
+    },
+    {
+      "id": "6917c4e2c57c10797ba3f1ff",
+      "day": "2025-11-14T00:00:00.000Z",
+      "averageStakeDurationAI": 842.0534143518519,
+      "averageStakeDurationGaming": 996.2636921296296,
+      "unixTimestamp": 1763078400000
+    },
+    {
+      "id": "69191667c57c10797ba3f3d0",
+      "day": "2025-11-15T00:00:00.000Z",
+      "averageStakeDurationAI": 665.8384143518518,
+      "averageStakeDurationGaming": 758.496896494709,
+      "unixTimestamp": 1763164800000
+    },
+    {
+      "id": "691a67dec57c10797ba3f5b0",
+      "day": "2025-11-16T00:00:00.000Z",
+      "averageStakeDurationAI": 66.44716435185185,
+      "averageStakeDurationGaming": 801.3541782407408,
+      "unixTimestamp": 1763251200000
+    },
+    {
+      "id": "691bb961c57c10797ba3f780",
+      "day": "2025-11-17T00:00:00.000Z",
+      "averageStakeDurationAI": 9.09792824074074,
+      "averageStakeDurationGaming": 961.5558449074074,
+      "unixTimestamp": 1763337600000
+    },
+    {
+      "id": "691d0aefc57c10797ba3f951",
+      "day": "2025-11-18T00:00:00.000Z",
+      "averageStakeDurationAI": 337.8530671296296,
+      "averageStakeDurationGaming": 377.360150462963,
+      "unixTimestamp": 1763424000000
+    },
+    {
+      "id": "691e5c7ccd3a48104b21b6ae",
+      "day": "2025-11-19T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 980.0129282407407,
+      "unixTimestamp": 1763510400000
+    },
+    {
+      "id": "691fae5fcd3a48104b21c225",
+      "day": "2025-11-20T00:00:00.000Z",
+      "averageStakeDurationAI": 90.86626157407407,
+      "averageStakeDurationGaming": 964.3297615740742,
+      "unixTimestamp": 1763596800000
+    },
+    {
+      "id": "6920ff66cd3a48104b21c3f6",
+      "day": "2025-11-21T00:00:00.000Z",
+      "averageStakeDurationAI": 93.19452546296296,
+      "averageStakeDurationGaming": 822.7351504629629,
+      "unixTimestamp": 1763683200000
+    },
+    {
+      "id": "692251a5cd3a48104b21c5c6",
+      "day": "2025-11-22T00:00:00.000Z",
+      "averageStakeDurationAI": 494.6004976851852,
+      "averageStakeDurationGaming": 384.6443865740741,
+      "unixTimestamp": 1763769600000
+    },
+    {
+      "id": "6923a2cecd3a48104b21c7a5",
+      "day": "2025-11-23T00:00:00.000Z",
+      "averageStakeDurationAI": 47.30501157407407,
+      "averageStakeDurationGaming": 593.5857060185184,
+      "unixTimestamp": 1763856000000
+    },
+    {
+      "id": "6924f406cd3a48104b21c976",
+      "day": "2025-11-24T00:00:00.000Z",
+      "averageStakeDurationAI": 481.9485532407408,
+      "averageStakeDurationGaming": 954.4812268518518,
+      "unixTimestamp": 1763942400000
+    },
+    {
+      "id": "6926455bcd3a48104b21cb47",
+      "day": "2025-11-25T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 944.2964467592592,
+      "unixTimestamp": 1764028800000
+    },
+    {
+      "id": "692796ddcd3a48104b21cd1a",
+      "day": "2025-11-26T00:00:00.000Z",
+      "averageStakeDurationAI": 0,
+      "averageStakeDurationGaming": 383.0465856481481,
+      "unixTimestamp": 1764115200000
+    },
+    {
+      "id": "6928e888cd3a48104b21d88c",
+      "day": "2025-11-27T00:00:00.000Z",
+      "averageStakeDurationAI": 202.5248032407407,
+      "averageStakeDurationGaming": 699.5307893518518,
+      "unixTimestamp": 1764201600000
+    },
+    {
+      "id": "692a39f4cd3a48104b21da5c",
+      "day": "2025-11-28T00:00:00.000Z",
+      "averageStakeDurationAI": 427.206400462963,
+      "averageStakeDurationGaming": 664.6845254629629,
+      "unixTimestamp": 1764288000000
+    },
+    {
+      "id": "692b8b67cd3a48104b21dc2d",
+      "day": "2025-11-29T00:00:00.000Z",
+      "averageStakeDurationAI": 949.1440393518518,
+      "averageStakeDurationGaming": 950.4550115740739,
+      "unixTimestamp": 1764374400000
+    },
+    {
+      "id": "692cdcedcd3a48104b21de19",
+      "day": "2025-11-30T00:00:00.000Z",
+      "averageStakeDurationAI": 920.3541782407408,
+      "averageStakeDurationGaming": 997.0166782407407,
+      "unixTimestamp": 1764460800000
+    },
+    {
+      "id": "692e2ee2cd3a48104b21dfea",
+      "day": "2025-12-01T00:00:00.000Z",
+      "averageStakeDurationAI": 590.3344560185185,
+      "averageStakeDurationGaming": 0,
+      "unixTimestamp": 1764547200000
+    }
+  ]
+}
